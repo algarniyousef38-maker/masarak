@@ -1,0 +1,1492 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مسارك | فرص تناسب مرحلتك المهنية</title>
+<meta name="description" content="منصة سعودية للوظائف وبرامج الخريجين وفرص أصحاب الخبرة وحملة الماجستير — بحث حقيقي حسب المدينة والمنطقة والمرحلة المهنية.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مسارك">
+<meta property="og:title" content="مسارك | فرص تناسب مرحلتك المهنية">
+<meta property="og:description" content="اكتشف فرصًا وظيفية مختارة من جهات سعودية حسب مدينتك ومرحلتك المهنية.">
+<meta property="og:locale" content="ar_SA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="مسارك | فرص تناسب مرحلتك المهنية">
+<meta name="twitter:description" content="اكتشف فرصًا وظيفية مختارة من جهات سعودية حسب مدينتك ومرحلتك المهنية.">
+<meta name="theme-color" content="#0b3b2c">
+<link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="%230B3B2C"/><path d="M14 46 C 24 46, 22 20, 34 20 C 46 20, 42 40, 52 32" stroke="%23E8B045" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="14" cy="46" r="4" fill="%23fff"/><circle cx="52" cy="32" r="4" fill="%23fff"/></svg>'>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#152420; --ink-2:#4a5c55; --line:#e0e8e3;
+  --bg:#f5f8f6; --card:#ffffff;
+  --night:#0b3b2c; --night-2:#0e4a37; --night-line:rgba(255,255,255,.14);
+  --green:#0f6b4a; --green-d:#0b503a; --green-t:#e5f1ec;
+  --gold:#e8b045; --gold-ink:#8a5f10; --gold-t:#fdf3df;
+  --r:16px; --shadow:0 10px 34px rgba(11,59,44,.10);
+  --disp:'Alexandria',sans-serif; --body:'IBM Plex Sans Arabic',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.75;font-size:16px}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+svg{display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--disp);line-height:1.45}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--green);background:var(--green-t);padding:5px 14px;border-radius:99px}
+.eyebrow.on-dark{color:var(--gold);background:rgba(232,176,69,.13)}
+.muted{color:var(--ink-2)}
+.icon{width:18px;height:18px;flex:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+
+/* Scroll reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .rv{opacity:1;transform:none}
+}
+
+/* ===== Header ===== */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:20px;height:66px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:800;font-size:21px}
+.brand .mark{width:38px;height:38px;border-radius:11px;background:var(--night);display:grid;place-items:center}
+.nav-links{display:flex;gap:2px;margin-inline-start:6px}
+.nav-links a{padding:8px 12px;border-radius:9px;font-size:14.5px;font-weight:500;color:var(--ink-2)}
+.nav-links a:hover,.nav-links a.on{background:var(--green-t);color:var(--green)}
+.nav .spacer{flex:1}
+.saved-btn{display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;border-radius:99px;padding:7px 14px;font-size:14px;font-weight:600}
+.saved-btn:hover{border-color:var(--green)}
+.saved-count{background:var(--green);color:#fff;border-radius:99px;min-width:20px;height:20px;display:grid;place-items:center;font-size:12px}
+.menu-btn{display:none;border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px}
+@media(max-width:880px){
+  .nav-links{display:none;position:absolute;top:66px;inset-inline:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:10px 16px;box-shadow:var(--shadow)}
+  .nav-links.open{display:flex}
+  .menu-btn{display:block}
+}
+
+/* ===== Dark hero — signature ===== */
+.hero{background:radial-gradient(1100px 480px at 85% -10%,var(--night-2),var(--night));color:#fff;padding:66px 0 118px;position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1.2px,transparent 1.2px);background-size:26px 26px;pointer-events:none}
+.hero .wrap{position:relative;z-index:2}
+.hero h1{font-size:clamp(31px,4.6vw,50px);font-weight:900;margin:16px 0 12px;letter-spacing:-.5px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{max-width:580px;font-size:17px;color:rgba(255,255,255,.78)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero-art{display:none}}
+
+/* المسار — الرسم المميز */
+.hero-art{position:relative}
+.hero-art svg{width:100%;height:auto;overflow:visible}
+.path-line{stroke:var(--gold);stroke-width:2.5;fill:none;stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.2s .3s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.path-stop{opacity:0;animation:pop .4s ease forwards}
+.path-stop:nth-of-type(2){animation-delay:.7s}.path-stop:nth-of-type(3){animation-delay:1.2s}
+.path-stop:nth-of-type(4){animation-delay:1.7s}.path-stop:nth-of-type(5){animation-delay:2.2s}
+@keyframes pop{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+.hero-art text{font-family:var(--body);font-size:13px;font-weight:700;fill:rgba(255,255,255,.85)}
+.hero-art .glow{filter:drop-shadow(0 0 8px rgba(232,176,69,.7))}
+
+.quick-chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.qchip{background:rgba(255,255,255,.09);border:1px solid var(--night-line);color:#fff;border-radius:99px;padding:6px 15px;font-size:13.5px;font-weight:600;transition:.15s}
+.qchip:hover{background:rgba(232,176,69,.18);border-color:var(--gold)}
+
+/* Search — floats over hero edge */
+.search-shell{margin-top:-72px;position:relative;z-index:5}
+.search{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px;display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:12px}
+.search label{font-size:12.5px;font-weight:700;color:var(--ink-2);display:block;margin-bottom:4px}
+.search input,.search select{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;background:#fff;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;border-radius:11px;padding:12px 22px;font-weight:700;font-size:15px;transition:.15s}
+.btn-g{background:var(--green);color:#fff}.btn-g:hover{background:var(--green-d)}
+.btn-gold{background:var(--gold);color:#3a2a05}.btn-gold:hover{filter:brightness(1.05)}
+.btn-o{background:#fff;border:1.5px solid var(--green);color:var(--green)}
+.btn-o:hover{background:var(--green-t)}
+.search .btn{align-self:end;height:46px}
+@media(max-width:880px){.search{grid-template-columns:1fr 1fr}.search .btn{grid-column:1/-1}}
+@media(max-width:560px){.search{grid-template-columns:1fr}}
+
+/* ===== Level cards ===== */
+.levels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:26px 0}
+.level-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;display:flex;gap:12px;align-items:center;transition:.18s;text-align:start}
+.level-card:hover{border-color:var(--green);transform:translateY(-3px);box-shadow:var(--shadow)}
+.level-card .ic{width:44px;height:44px;border-radius:12px;background:var(--green-t);color:var(--green);display:grid;place-items:center;flex:none}
+.level-card b{display:block;font-size:15px}
+.level-card span{font-size:13px;color:var(--ink-2)}
+@media(max-width:880px){.levels{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.levels{grid-template-columns:1fr}}
+
+section{padding:36px 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:14px;margin-bottom:20px;flex-wrap:wrap}
+.sec-head h2{font-size:27px;font-weight:800}
+
+/* Sort + filter bar */
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.tbtn{border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 16px;font-size:13.5px;font-weight:600;color:var(--ink-2)}
+.tbtn.on{background:var(--night);border-color:var(--night);color:#fff}
+.tbtn:hover:not(.on){border-color:var(--green);color:var(--green)}
+
+/* ===== Job cards ===== */
+.jobs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(325px,1fr));gap:16px}
+.job-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:flex;flex-direction:column;gap:10px;position:relative;transition:.18s}
+.job-card:hover{border-color:var(--green);box-shadow:var(--shadow);transform:translateY(-2px)}
+.job-card.feat{border-color:#eeda9f;background:linear-gradient(180deg,#fffdf6, #fff)}
+.job-top{display:flex;gap:12px;align-items:flex-start}
+.logo-chip{width:47px;height:47px;border-radius:13px;display:grid;place-items:center;font-family:var(--disp);font-weight:800;font-size:15px;color:#fff;flex:none}
+.job-card h3{font-size:17px;font-weight:700}
+.job-card .co{font-size:13.5px;color:var(--ink-2)}
+.sal{font-size:13.5px;font-weight:700;color:var(--green);display:flex;align-items:center;gap:6px}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tag{font-size:12.5px;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:3px 11px;color:var(--ink-2);display:inline-flex;align-items:center;gap:5px}
+.tag.gold{background:var(--gold-t);border-color:#f0d9a8;color:var(--gold-ink);font-weight:700}
+.job-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:9px;border-top:1px dashed var(--line)}
+.job-foot .time{font-size:12.5px;color:var(--ink-2)}
+.job-foot a{color:var(--green);font-weight:700;font-size:14px;display:inline-flex;align-items:center;gap:5px}
+.heart{position:absolute;top:14px;inset-inline-start:14px;background:none;border:none;color:#b9c7c1;padding:4px;transition:.15s}
+.heart:hover{color:var(--green);transform:scale(1.1)}
+.heart.on{color:#d34a4a}
+.empty{background:var(--card);border:1.5px dashed var(--line);border-radius:var(--r);padding:46px 24px;text-align:center;color:var(--ink-2)}
+.empty b{display:block;color:var(--ink);font-size:17px;margin-bottom:6px}
+
+/* Regions */
+.regions{display:flex;flex-wrap:wrap;gap:9px}
+.region-chip{border:1px solid var(--line);background:#fff;border-radius:12px;padding:9px 16px;font-size:14px;font-weight:600;display:flex;gap:8px;align-items:center;transition:.15s}
+.region-chip:hover{border-color:var(--green);color:var(--green)}
+.region-chip small{color:var(--ink-2);font-weight:500}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;text-align:center}
+.stat b{font-family:var(--disp);font-size:29px;color:var(--green);display:block}
+.stat span{font-size:13px;color:var(--ink-2)}
+.demo-note{font-size:12.5px;color:var(--ink-2);text-align:center;margin-top:10px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* ===== Detail ===== */
+.detail{display:grid;grid-template-columns:1fr 330px;gap:22px;align-items:start;padding:38px 0 20px}
+.detail-main{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.detail-main h1{font-size:27px;font-weight:800;margin:6px 0 4px}
+.detail-main h2{font-size:18px;font-weight:700;margin:24px 0 10px;color:var(--green)}
+.detail-main ul{padding-inline-start:22px;display:grid;gap:6px}
+.aside{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;position:sticky;top:86px;display:grid;gap:12px}
+.kv{display:flex;justify-content:space-between;font-size:14px;border-bottom:1px dashed var(--line);padding-bottom:9px}
+.kv b{font-weight:600;color:var(--ink-2)}
+@media(max-width:880px){.detail{grid-template-columns:1fr}.aside{position:static}}
+.crumb{font-size:13.5px;color:var(--ink-2);padding-top:22px}
+.crumb a{color:var(--green);font-weight:600}
+/* مؤشر المسار داخل التفاصيل */
+.mini-path{display:flex;align-items:center;gap:0;margin:16px 0 4px}
+.mp-node{display:flex;flex-direction:column;align-items:center;gap:5px;flex:1;position:relative}
+.mp-node::before{content:'';position:absolute;top:7px;inset-inline-start:-50%;width:100%;height:2px;background:var(--line)}
+.mp-node:first-child::before{display:none}
+.mp-dot{width:15px;height:15px;border-radius:99px;background:#fff;border:2.5px solid var(--line);z-index:1}
+.mp-node.hit .mp-dot{background:var(--gold);border-color:var(--gold);box-shadow:0 0 0 5px var(--gold-t)}
+.mp-node span{font-size:11.5px;color:var(--ink-2);font-weight:600}
+.mp-node.hit span{color:var(--gold-ink)}
+
+/* ===== Forms ===== */
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:grid;gap:14px}
+.form-card label{font-size:13px;font-weight:700}
+.form-card input,.form-card select,.form-card textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;margin-top:4px}
+.form-card textarea{min-height:88px;resize:vertical}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.f-row{grid-template-columns:1fr}}
+.err{color:#c03636;font-size:12.5px;display:none}
+.field.bad .err{display:block}
+.field.bad input,.field.bad select,.field.bad textarea{border-color:#c03636}
+.notice{border-radius:12px;padding:13px 16px;font-size:14px;display:flex;gap:10px;align-items:flex-start}
+.notice.info{background:var(--green-t);color:var(--green-d)}
+.notice.warn{background:var(--gold-t);color:var(--gold-ink)}
+.toast{position:fixed;bottom:22px;inset-inline-start:50%;transform:translateX(50%) translateY(10px);background:var(--night);color:#fff;border-radius:99px;padding:11px 22px;font-size:14px;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:99}
+.toast.show{opacity:1;transform:translateX(50%) translateY(0)}
+
+/* Employer split */
+.emp-split{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:start}
+@media(max-width:920px){.emp-split{grid-template-columns:1fr}}
+.preview{position:sticky;top:86px}
+.preview .job-card{cursor:default}
+.preview-label{font-size:13px;font-weight:700;color:var(--ink-2);margin-bottom:9px;display:flex;gap:7px;align-items:center}
+.pulse{width:8px;height:8px;border-radius:99px;background:var(--gold);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* Packages */
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pack{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:flex;flex-direction:column;gap:10px}
+.pack.hot{border:2px solid var(--green);position:relative}
+.pack.hot::before{content:'الأكثر مناسبة للانطلاق';position:absolute;top:-13px;inset-inline-start:18px;background:var(--green);color:#fff;font-size:12px;font-weight:700;border-radius:99px;padding:3px 13px}
+.pack .price{font-family:var(--disp);font-size:26px;font-weight:800;color:var(--green)}
+.pack ul{list-style:none;display:grid;gap:7px;font-size:14px}
+.pack li{display:flex;gap:8px;align-items:center}
+@media(max-width:820px){.packs{grid-template-columns:1fr}}
+
+/* Guides */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.guide{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;display:grid;gap:9px;align-content:start}
+.guide h3{font-size:18px;font-weight:700}
+.guide a.more{color:var(--green);font-weight:700;font-size:14px}
+
+/* Dashboard */
+.dash-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:22px 0}
+@media(max-width:700px){.dash-stats{grid-template-columns:repeat(2,1fr)}}
+.draft-row{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+.draft-row .st{font-size:12.5px;background:var(--gold-t);color:var(--gold-ink);border-radius:99px;padding:3px 12px;font-weight:700}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:9px;padding:6px 14px;font-size:13.5px;font-weight:600}
+.mini-btn.danger{color:#c03636;border-color:#e8c9c9}
+
+/* CTA / footer */
+.cta{background:linear-gradient(135deg,var(--night-2),var(--night));color:#fff;border-radius:20px;padding:36px;display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;position:relative;overflow:hidden}
+.cta::after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.05) 1.2px,transparent 1.2px);background-size:24px 24px;pointer-events:none}
+.cta>*{position:relative;z-index:1}
+.cta h2{font-size:24px}
+.cta p{opacity:.82;font-size:15px}
+.cta form{display:flex;gap:10px;flex-wrap:wrap}
+.cta input{border:none;border-radius:11px;padding:12px 16px;font:inherit;min-width:250px}
+.cta.light{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.cta.light::after{display:none}
+footer{margin-top:46px;border-top:1px solid var(--line);background:#fff}
+.foot{display:flex;justify-content:space-between;gap:24px;padding:30px 0;flex-wrap:wrap}
+.foot .links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--ink-2)}
+.foot .links a:hover{color:var(--green)}
+.foot-note{font-size:12.5px;color:var(--ink-2);padding-bottom:24px}
+
+/* Static pages */
+.prose{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:30px;max-width:820px;margin:34px auto}
+.prose h1{font-size:28px;margin-bottom:14px}
+.prose h2{font-size:18px;color:var(--green);margin:22px 0 8px}
+.prose p,.prose li{color:var(--ink-2);font-size:15px}
+.prose ul{padding-inline-start:22px;display:grid;gap:6px}
+.page-hero{padding:44px 0 10px}
+.page-hero h1{font-size:clamp(26px,4vw,38px);font-weight:800;margin-top:12px}
+.page-hero p{max-width:620px;color:var(--ink-2);margin-top:8px}
+
+/* ===== الوضع الليلي ===== */
+[data-theme="dark"]{--bg:#0c1411;--card:#121e19;--ink:#e9f1ed;--ink-2:#9fb5ac;--line:#233830;--green-t:rgba(35,150,105,.16);--gold-t:rgba(232,176,69,.12);--gold-ink:#e8c06a;--shadow:0 10px 34px rgba(0,0,0,.4)}
+[data-theme="dark"] header{background:rgba(12,20,17,.92)}
+[data-theme="dark"] .saved-btn,[data-theme="dark"] .menu-btn,[data-theme="dark"] .tbtn,[data-theme="dark"] .mini-btn,[data-theme="dark"] .region-chip,[data-theme="dark"] .btn-o,[data-theme="dark"] .theme-btn{background:var(--card);color:var(--ink)}
+[data-theme="dark"] .btn-o{color:#4fce9d;border-color:#2c4a3d}
+[data-theme="dark"] .search input,[data-theme="dark"] .search select,[data-theme="dark"] .form-card input,[data-theme="dark"] .form-card select,[data-theme="dark"] .form-card textarea,[data-theme="dark"] .status-sel{background:#0f1a15;color:var(--ink);border-color:var(--line)}
+[data-theme="dark"] .job-card.feat{background:linear-gradient(180deg,#1b2417,var(--card))}
+[data-theme="dark"] .cta.light{background:var(--card);color:var(--ink)}
+[data-theme="dark"] .tag{background:#0f1a15}
+[data-theme="dark"] .mp-dot{background:var(--card)}
+[data-theme="dark"] .cta input{background:#0f1a15;color:var(--ink)}
+.theme-btn{border:1px solid var(--line);background:#fff;border-radius:99px;width:38px;height:38px;display:grid;place-items:center;color:var(--ink-2);flex:none}
+.theme-btn:hover{border-color:var(--green);color:var(--green)}
+.theme-btn svg{width:18px;height:18px}
+
+/* ===== سجل التقديمات ===== */
+.app-row{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px;display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap}
+.status-sel{border:1px solid var(--line);border-radius:9px;padding:6px 10px;font:inherit;font-size:13.5px;background:#fff;color:var(--ink)}
+.st-pill{font-size:12px;border-radius:99px;padding:3px 12px;font-weight:700}
+
+/* ===== مؤشر الرواتب ===== */
+.insight{display:grid;gap:13px}
+.ins-row{display:grid;grid-template-columns:130px 1fr 120px;gap:12px;align-items:center}
+.ins-bar{height:12px;border-radius:99px;background:var(--green-t);overflow:hidden}
+.ins-fill{height:100%;border-radius:99px;background:linear-gradient(90deg,var(--green),#1a9a6c)}
+.ins-row b{font-size:13.5px}
+.ins-row span{font-size:13px;color:var(--ink-2)}
+@media(max-width:560px){.ins-row{grid-template-columns:96px 1fr 92px}}
+
+/* ===== مشاركة ===== */
+.share-row{display:flex;gap:8px}
+.share-row .btn{flex:1;padding:10px 6px;font-size:13.5px}
+
+/* ===== الملف المهني والمطابقة ===== */
+.setup{background:linear-gradient(135deg,var(--night-2),var(--night));color:#fff;border-radius:var(--r);padding:22px;display:grid;gap:14px;position:relative;overflow:hidden}
+.setup::after{content:'';position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.05) 1.2px,transparent 1.2px);background-size:24px 24px;pointer-events:none}
+.setup>*{position:relative;z-index:1}
+.setup h3{font-size:19px}
+.setup .f-row3{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:640px){.setup .f-row3{grid-template-columns:1fr}}
+.setup select{width:100%;border:none;border-radius:10px;padding:10px 12px;font:inherit;color:var(--ink);background:#fff}
+.setup .slabel{font-size:12.5px;font-weight:700;display:block;margin-bottom:5px;opacity:.85}
+.kw-chips{display:flex;flex-wrap:wrap;gap:8px}
+.kw{background:rgba(255,255,255,.1);border:1px solid var(--night-line);color:#fff;border-radius:99px;padding:6px 15px;font-size:13.5px;font-weight:600}
+.kw.on{background:var(--gold);border-color:var(--gold);color:#3a2a05}
+.match-badge{position:absolute;top:14px;inset-inline-end:14px;background:var(--green);color:#fff;font-size:11.5px;font-weight:800;border-radius:99px;padding:3px 10px}
+
+/* ===== المقارنة ===== */
+.cmp-toggle{position:absolute;top:14px;inset-inline-start:46px;background:none;border:none;color:#b9c7c1;padding:4px;transition:.15s}
+.cmp-toggle:hover{color:var(--green);transform:scale(1.1)}
+.cmp-toggle.on{color:var(--gold-ink)}
+[data-theme="dark"] .cmp-toggle.on{color:var(--gold)}
+.cmp-bar{position:fixed;bottom:0;inset-inline:0;background:var(--night);color:#fff;z-index:60;padding:12px 0;box-shadow:0 -8px 24px rgba(0,0,0,.2)}
+.cmp-bar .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.cmp-names{flex:1;font-size:13.5px;opacity:.9;min-width:160px}
+.cmp-table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+table.cmp{border-collapse:collapse;width:100%;min-width:640px}
+table.cmp th,table.cmp td{padding:13px 16px;border-bottom:1px solid var(--line);text-align:start;font-size:14px;vertical-align:top}
+table.cmp th{font-family:var(--disp);font-size:15px}
+table.cmp tr td:first-child,table.cmp tr th:first-child{color:var(--ink-2);font-weight:700;width:130px;background:var(--bg)}
+[data-theme="dark"] table.cmp tr td:first-child,[data-theme="dark"] table.cmp tr th:first-child{background:#0f1a15}
+
+/* ===== جاهزية التقديم ===== */
+.ready{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:grid;gap:12px}
+.ready-bar{height:14px;border-radius:99px;background:var(--green-t);overflow:hidden}
+.ready-fill{height:100%;background:linear-gradient(90deg,var(--green),#1a9a6c);transition:width .4s ease}
+.ready label{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;padding:9px 12px;border:1px solid var(--line);border-radius:11px;cursor:pointer;transition:.15s}
+.ready label:hover{border-color:var(--green)}
+.ready input{margin-top:4px;accent-color:var(--green)}
+.ready label.done{background:var(--green-t);border-color:transparent;text-decoration:line-through;color:var(--ink-2)}
+
+/* ===== تحسينات وصول وطباعة ===== */
+.skip{position:absolute;top:-60px;inset-inline-start:16px;background:var(--gold);color:#3a2a05;padding:9px 16px;border-radius:0 0 10px 10px;font-weight:700;z-index:99;transition:.2s}
+.skip:focus{top:0}
+.to-top{position:fixed;bottom:20px;inset-inline-end:20px;width:44px;height:44px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:var(--green);display:grid;place-items:center;box-shadow:var(--shadow);z-index:55;opacity:0;pointer-events:none;transition:.25s}
+.to-top.show{opacity:1;pointer-events:auto}
+body.has-cmp .to-top{bottom:84px}
+@media print{
+  header,footer,.aside button,.aside .btn,.share-row,.to-top,.cmp-bar,.toast,.notice,.heart,.cmp-toggle{display:none!important}
+  .detail{grid-template-columns:1fr}
+  body{background:#fff}
+  section:last-of-type{display:none}
+}
+
+/* ===== المساحات الإعلانية ===== */
+.ad-card{background:var(--card);border:1.5px dashed var(--line);border-radius:var(--r);padding:16px;position:relative;margin:10px 0}
+.ad-card .ad-label{position:absolute;top:-10px;inset-inline-start:14px;background:var(--bg);border:1px solid var(--line);color:var(--ink-2);font-size:11px;font-weight:700;border-radius:99px;padding:1px 10px}
+[data-theme="dark"] .ad-card .ad-label{background:var(--card)}
+.ad-card a{display:flex;gap:14px;align-items:center}
+.ad-card img{width:84px;height:84px;object-fit:cover;border-radius:12px;flex:none}
+.ad-card b{font-family:var(--disp);font-size:15.5px}
+.ad-card p{font-size:13.5px;color:var(--ink-2)}
+.ad-card:hover{border-color:var(--gold)}
+</style>
+</head>
+<body>
+<a class="skip" href="#app">تجاوز إلى المحتوى</a>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#/" aria-label="مسارك — الصفحة الرئيسية">
+      <span class="mark"><svg width="23" height="23" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 46 C 24 46, 22 20, 34 20 C 46 20, 42 40, 52 32" stroke="#E8B045" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="14" cy="46" r="5" fill="#fff"/><circle cx="52" cy="32" r="5" fill="#fff"/></svg></span>
+      مسارك
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="القائمة" aria-expanded="false">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="التنقل الرئيسي">
+      <a href="#/" data-nav="home">الوظائف</a>
+      <a href="#/graduate-programs" data-nav="grad">برامج الخريجين</a>
+      <a href="#/masters-jobs" data-nav="masters">وظائف الماجستير</a>
+      <a href="#/career-tips" data-nav="tips">نصائح مهنية</a>
+      <a href="#/applications" data-nav="apps">تقديماتي</a>
+      <a href="#/employers" data-nav="emp">للشركات</a>
+    </nav>
+    <span class="spacer"></span>
+    <button class="theme-btn" id="themeBtn" aria-label="تبديل الوضع الليلي"></button>
+    <a class="saved-btn" href="#/saved" aria-label="الوظائف المحفوظة">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+      المحفوظات <span class="saved-count" id="savedCount">0</span>
+    </a>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a class="brand" href="#/" style="font-size:18px">
+          <span class="mark" style="width:31px;height:31px"><svg width="18" height="18" viewBox="0 0 64 64" aria-hidden="true"><path d="M14 46 C 24 46, 22 20, 34 20 C 46 20, 42 40, 52 32" stroke="#E8B045" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="14" cy="46" r="5" fill="#fff"/><circle cx="52" cy="32" r="5" fill="#fff"/></svg></span>
+          مسارك
+        </a>
+        <p class="muted" style="max-width:340px;font-size:13.5px;margin-top:10px">منصة سعودية تساعدك على اكتشاف الفرصة الأنسب في كل مرحلة من مسيرتك المهنية.</p>
+      </div>
+      <div class="links">
+        <a href="#/employers">أعلن عن وظيفة</a>
+        <a href="#/about">عن مسارك</a>
+        <a href="#/privacy">سياسة الخصوصية</a>
+        <a href="#/terms">الشروط والأحكام</a>
+        <a href="mailto:hello@masarak-jobs.sa">تواصل معنا</a>
+      </div>
+    </div>
+    <p class="foot-note">© 2026 مسارك — نسخة أولية للمعاينة. بيانات الوظائف المعروضة توضيحية لغرض تجربة المنصة قبل ربط مصادر التوظيف الرسمية.</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="العودة للأعلى"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5m-7 7 7-7 7 7"/></svg></button>
+<div id="cmpBar"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+/* =========================================================
+   البيانات — كل الأرقام تُحسب من هنا
+   ========================================================= */
+const LEVELS = {fresh:'حديثو التخرج', exp:'أصحاب الخبرة', masters:'الماجستير', lead:'وظائف قيادية'};
+const LEVEL_ORDER=['fresh','exp','masters','lead'];
+const MODES  = {full:'دوام كامل', part:'دوام جزئي', intern:'تدريب', remote:'عن بُعد', hybrid:'هجين'};
+
+const REGIONS = {
+'منطقة الرياض':['الرياض','الدرعية','الخرج','الدلم','الدوادمي','عفيف','القويعية','شقراء','المجمعة','الزلفي','الغاط','ثادق','حريملاء','رماح','مرات','وادي الدواسر','السليل','الأفلاج','حوطة بني تميم','الحريق'],
+'منطقة مكة المكرمة':['مكة المكرمة','جدة','الطائف','رابغ','القنفذة','الليث','خليص','الجموم','الكامل','بحرة','رنية','تربة','الخرمة','ميسان','أضم','العرضيات','المويه'],
+'منطقة المدينة المنورة':['المدينة المنورة','ينبع','العلا','بدر','خيبر','الحناكية','المهد','وادي الفرع'],
+'منطقة القصيم':['بريدة','عنيزة','الرس','البكيرية','البدائع','المذنب','رياض الخبراء','عيون الجواء','النبهانية','عقلة الصقور','الأسياح','الشماسية','ضرية'],
+'المنطقة الشرقية':['الدمام','الخبر','الظهران','الأحساء','الهفوف','المبرز','الجبيل','القطيف','رأس تنورة','بقيق','حفر الباطن','الخفجي','النعيرية','قرية العليا'],
+'منطقة عسير':['أبها','خميس مشيط','بيشة','محايل عسير','النماص','تنومة','سراة عبيدة','ظهران الجنوب','أحد رفيدة','رجال ألمع','بلقرن','تثليث','المجاردة','بارق'],
+'منطقة تبوك':['تبوك','نيوم - تبوك','ضباء','الوجه','أملج','حقل','تيماء','البدع'],
+'منطقة حائل':['حائل','بقعاء','الغزالة','الشنان','موقق','الحائط','الشملي','سميراء'],
+'منطقة الحدود الشمالية':['عرعر','رفحاء','طريف','العويقيلة'],
+'منطقة جازان':['جازان','صبيا','أبو عريش','صامطة','بيش','الدرب','ضمد','أحد المسارحة','العارضة','العيدابي','الريث','فيفاء','فرسان','هروب'],
+'منطقة نجران':['نجران','شرورة','حبونا','بدر الجنوب','يدمة','ثار','خباش'],
+'منطقة الباحة':['الباحة','بلجرشي','المندق','المخواة','قلوة','العقيق','القرى','غامد الزناد','الحجرة','بني حسن'],
+'منطقة الجوف':['سكاكا','دومة الجندل','القريات','طبرجل']
+};
+
+/* =====================================================================
+   ⚙️ مصدر الوظائف — لوحة التحكم الخاصة بك (Google Sheets)
+   =====================================================================
+   عبّي وظائفك في جدول Google Sheets بدل تعديل الكود:
+   1) ارفع ملف القالب masarak-jobs-template.csv إلى Google Sheets
+      (ملف > استيراد > تحميل)
+   2) من الجدول: ملف > مشاركة > النشر على الويب
+      اختر الورقة + صيغة CSV ثم انسخ الرابط
+   3) الصق الرابط هنا بين علامتي التنصيص واحفظ وارفع الملف مرة واحدة:   */
+const SHEET_URL='';
+/* ---------------------------------------------------------------------
+   💰 الإعلانات الخارجية (اختياري):
+   أ) إعلانات الرعاة المباشرين — أنشئ ورقة ثانية في نفس الجدول باسم
+      "الإعلانات" بأعمدة قالب masarak-ads-template.csv، انشرها CSV
+      والصق رابطها هنا. تتحكم فيها من الجدول مباشرة:               */
+const ADS_URL='';
+/* ب) Google AdSense — بعد قبول موقعك في AdSense، الصق معرف الناشر
+      هنا (يبدأ بـ ca-pub-) وستظهر إعلاناته تلقائيًا في نفس المساحات
+      عند عدم وجود إعلان راعٍ مباشر:                                  */
+const ADSENSE_CLIENT='';
+/* بعدها أي وظيفة تضيفها أو تعدلها في الجدول تظهر بالموقع تلقائيًا
+   خلال دقائق — بدون أي رفع أو تعديل كود.
+   لو الرابط فاضي أو تعذر الوصول، تُعرض الوظائف المدمجة أدناه.        */
+
+let JOBS = [
+{id:'j01',t:'محلل بيانات',co:'شركة مالية سعودية',ch:'مب',cl:'#0f6b4a',city:'الرياض',lvl:'exp',mode:'full',deg:'بكالوريوس',ago:'منذ ساعتين',ts:98,feat:true,sal:'12,000 – 16,000 ر.س',dl:'التقديم حتى 20 أغسطس',
+ d:'تحليل بيانات العملاء والمنتجات المالية وبناء لوحات معلومات تدعم قرارات الإدارة، والعمل مع فرق المخاطر والتسويق على تقارير دورية.',
+ req:['بكالوريوس في علوم البيانات أو الإحصاء أو تخصص قريب','خبرة سنتين فأكثر في SQL وPower BI أو Tableau','قدرة على تحويل البيانات إلى توصيات واضحة','إجادة العربية والإنجليزية كتابةً'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة محلل بيانات'},
+{id:'j02',t:'مهندس برمجيات',co:'شركة تقنيات التعليم',ch:'تع',cl:'#1c5d8f',city:'جدة',lvl:'exp',mode:'full',deg:'بكالوريوس',ago:'منذ 3 ساعات',ts:97,feat:false,sal:'14,000 – 19,000 ر.س',dl:'التقديم حتى 31 أغسطس',
+ d:'تطوير منصات تعليمية بواجهات ويب حديثة، والمشاركة في تصميم واجهات برمجة التطبيقات وتحسين الأداء وتجربة المستخدم.',
+ req:['بكالوريوس علوم حاسب أو هندسة برمجيات','خبرة عملية في JavaScript/TypeScript وأحد أطر الواجهات','فهم جيد لقواعد البيانات وGit','خبرة في بيئات Agile ميزة إضافية'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة مهندس برمجيات'},
+{id:'j03',t:'أخصائي تسويق رقمي',co:'مجموعة تجارية',ch:'مج',cl:'#a4551f',city:'الدمام',lvl:'fresh',mode:'hybrid',deg:'بكالوريوس',ago:'منذ 5 ساعات',ts:96,feat:false,sal:'7,000 – 9,500 ر.س',dl:'التقديم حتى 10 أغسطس',
+ d:'إدارة الحملات الإعلانية على المنصات الاجتماعية ومحركات البحث، وتحليل الأداء، وإعداد محتوى تسويقي بالعربية.',
+ req:['بكالوريوس تسويق أو إعلام أو تخصص قريب','معرفة بأدوات إعلانات ميتا وقوقل','مهارات كتابة محتوى عربي سليم','شهادات تسويق رقمي ميزة إضافية'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة أخصائي تسويق رقمي'},
+{id:'j04',t:'باحث سياسات عامة',co:'مركز أبحاث وطني',ch:'مر',cl:'#5b3f8f',city:'الرياض',lvl:'masters',mode:'full',deg:'ماجستير',ago:'اليوم',ts:95,feat:true,sal:'15,000 – 20,000 ر.س',dl:'التقديم حتى 25 أغسطس',
+ d:'إعداد أوراق سياسات ودراسات مقارنة في ملفات التنمية الاقتصادية والاجتماعية، ودعم صناع القرار بتحليلات مبنية على الأدلة.',
+ req:['ماجستير في السياسات العامة أو الاقتصاد أو العلوم السياسية','خبرة في مناهج البحث الكمي والنوعي','قدرة على الكتابة التحليلية بالعربية والإنجليزية','إلمام بأدوات التحليل الإحصائي'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة باحث سياسات عامة'},
+{id:'j05',t:'مدير اتصال مؤسسي',co:'شركة تطوير وطنية',ch:'تط',cl:'#0f6b4a',city:'الرياض',lvl:'lead',mode:'full',deg:'ماجستير',ago:'اليوم',ts:94,feat:false,sal:'28,000 – 35,000 ر.س',dl:'التقديم حتى 15 أغسطس',
+ d:'قيادة استراتيجية الاتصال الداخلي والخارجي، وإدارة العلاقات الإعلامية والهوية المؤسسية، والإشراف على فريق الاتصال.',
+ req:['ماجستير في الاتصال أو الإعلام أو إدارة الأعمال','خبرة 8 سنوات فأكثر منها 3 في دور قيادي','سجل مثبت في إدارة الأزمات الإعلامية','شبكة علاقات إعلامية قوية'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة مدير اتصال مؤسسي'},
+{id:'j06',t:'متدرب موارد بشرية',co:'برنامج تطوير الخريجين',ch:'خر',cl:'#8f6a1c',city:'الخبر',lvl:'fresh',mode:'intern',deg:'بكالوريوس',ago:'اليوم',ts:93,feat:false,sal:'4,000 ر.س (مكافأة)',dl:'التقديم حتى 5 أغسطس',
+ d:'تدريب عملي لمدة 6 أشهر في إدارات التوظيف وتطوير الموظفين، مع توجيه مباشر وفرصة للتثبيت حسب الأداء.',
+ req:['بكالوريوس موارد بشرية أو إدارة أعمال حديث','تخرج خلال آخر سنتين','مهارات تواصل وتنظيم','معرفة أساسية بأنظمة العمل السعودية'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على تدريب الموارد البشرية'},
+{id:'j07',t:'أخصائي علاقات حكومية',co:'شركة خدمات لوجستية',ch:'لو',cl:'#1c5d8f',city:'جدة',lvl:'exp',mode:'full',deg:'بكالوريوس',ago:'أمس',ts:92,feat:false,sal:'10,000 – 13,000 ر.س',dl:'التقديم حتى 18 أغسطس',
+ d:'متابعة المعاملات الحكومية وتراخيص المنشأة، وبناء علاقات مع الجهات التنظيمية، وضمان الامتثال للأنظمة.',
+ req:['بكالوريوس في القانون أو الإدارة العامة','خبرة 3 سنوات في العلاقات الحكومية','إلمام بالمنصات الحكومية السعودية','رخصة قيادة سارية'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة أخصائي علاقات حكومية'},
+{id:'j08',t:'محلل استثمار',co:'صندوق استثماري',ch:'صن',cl:'#5b3f8f',city:'الرياض',lvl:'masters',mode:'full',deg:'ماجستير',ago:'أمس',ts:91,feat:false,sal:'18,000 – 24,000 ر.س',dl:'التقديم حتى 28 أغسطس',
+ d:'تقييم الفرص الاستثمارية وبناء النماذج المالية وإعداد مذكرات الاستثمار للجان المختصة.',
+ req:['ماجستير مالية أو CFA مستوى ثاني فأعلى','خبرة في النمذجة المالية والتقييم','إتقان Excel المتقدم','خبرة في أسواق الخليج ميزة'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة محلل استثمار'},
+{id:'j09',t:'مصمم تجربة مستخدم',co:'منصة تقنية ناشئة',ch:'نا',cl:'#a4551f',city:'الرياض',lvl:'fresh',mode:'hybrid',deg:'بكالوريوس',ago:'أمس',ts:90,feat:false,sal:'8,000 – 11,000 ر.س',dl:'التقديم حتى 12 أغسطس',
+ d:'تصميم رحلات المستخدم والواجهات لتطبيق جوال، وإجراء اختبارات قابلية الاستخدام مع فريق المنتج.',
+ req:['بكالوريوس تصميم أو تخصص قريب','معرفة عملية بـ Figma','معرض أعمال (Portfolio) ولو من مشاريع دراسية','فهم أساسيات التصميم للغة العربية RTL'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة مصمم تجربة مستخدم'},
+{id:'j10',t:'مدير مشاريع تقنية',co:'جهة شبه حكومية',ch:'شح',cl:'#0f6b4a',city:'الرياض',lvl:'lead',mode:'full',deg:'بكالوريوس',ago:'قبل يومين',ts:89,feat:false,sal:'25,000 – 32,000 ر.س',dl:'التقديم حتى 22 أغسطس',
+ d:'إدارة محفظة مشاريع التحول الرقمي، والتنسيق بين الموردين والفرق الداخلية، ورفع تقارير الأداء للإدارة العليا.',
+ req:['شهادة PMP أو ما يعادلها','خبرة 7 سنوات في إدارة المشاريع التقنية','خبرة مع مشاريع القطاع الحكومي','مهارات تفاوض وقيادة فرق'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة مدير مشاريع تقنية'},
+{id:'j11',t:'محاسب أول',co:'شركة صناعية',ch:'صع',cl:'#8f6a1c',city:'الجبيل',lvl:'exp',mode:'full',deg:'بكالوريوس',ago:'قبل يومين',ts:88,feat:false,sal:'11,000 – 14,000 ر.س',dl:'التقديم حتى 30 أغسطس',
+ d:'إعداد القوائم المالية الشهرية، ومطابقة الحسابات، ودعم إقفالات نهاية الفترة والتدقيق الخارجي.',
+ req:['بكالوريوس محاسبة','خبرة 4 سنوات، ويفضل في قطاع صناعي','معرفة بمعايير IFRS','خبرة في أنظمة ERP مثل SAP أو Oracle'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة محاسب أول'},
+{id:'j12',t:'أخصائي أمن سيبراني',co:'بنك رقمي',ch:'بر',cl:'#1c5d8f',city:'الرياض',lvl:'exp',mode:'full',deg:'بكالوريوس',ago:'قبل يومين',ts:87,feat:true,sal:'16,000 – 21,000 ر.س',dl:'التقديم حتى 20 أغسطس',
+ d:'مراقبة الأنظمة والاستجابة للحوادث الأمنية، وتنفيذ اختبارات وتقييمات دورية وفق أطر الهيئة الوطنية للأمن السيبراني.',
+ req:['بكالوريوس أمن سيبراني أو علوم حاسب','شهادة Security+ أو CEH أو ما يعادلها','خبرة سنتين في مركز عمليات أمنية SOC','معرفة بضوابط ECC السعودية'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة أخصائي أمن سيبراني'},
+{id:'j13',t:'منسق فعاليات',co:'شركة سياحة وترفيه',ch:'ست',cl:'#a4551f',city:'العلا',lvl:'fresh',mode:'part',deg:'دبلوم',ago:'قبل 3 أيام',ts:86,feat:false,sal:'حسب الفعاليات',dl:'التقديم مفتوح',
+ d:'تنسيق الفعاليات الموسمية والتعامل مع الموردين والزوار، والعمل ضمن فريق تشغيل ميداني.',
+ req:['دبلوم أو بكالوريوس في أي تخصص','لباقة وحضور في التعامل مع الجمهور','استعداد للعمل مساءً وفي نهايات الأسبوع','إجادة الإنجليزية ميزة'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة منسق فعاليات'},
+{id:'j14',t:'محاضر إدارة أعمال',co:'كلية أهلية',ch:'كأ',cl:'#5b3f8f',city:'بريدة',lvl:'masters',mode:'full',deg:'ماجستير',ago:'قبل 3 أيام',ts:85,feat:false,sal:'13,000 – 17,000 ر.س',dl:'التقديم حتى 1 سبتمبر',
+ d:'تدريس مقررات إدارة الأعمال لمرحلة البكالوريوس، والمشاركة في تطوير الخطط الدراسية والإرشاد الأكاديمي.',
+ req:['ماجستير إدارة أعمال بتقدير جيد جدًا فأعلى','خبرة تدريس أو تدريب سنة فأكثر','قدرة على التدريس بالعربية والإنجليزية','نشر بحثي ميزة إضافية'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة محاضر إدارة أعمال'},
+{id:'j15',t:'مشرف سلاسل إمداد',co:'شركة تجزئة كبرى',ch:'تج',cl:'#0f6b4a',city:'الدمام',lvl:'exp',mode:'full',deg:'بكالوريوس',ago:'قبل 4 أيام',ts:84,feat:false,sal:'10,000 – 13,500 ر.س',dl:'التقديم حتى 25 أغسطس',
+ d:'الإشراف على عمليات المستودعات والتوزيع، ومتابعة مؤشرات الأداء، وتحسين كفاءة سلسلة الإمداد.',
+ req:['بكالوريوس سلاسل إمداد أو إدارة عمليات','خبرة 3 سنوات في بيئة تجزئة أو توزيع','إلمام بأنظمة WMS','قيادة فرق تشغيلية'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة مشرف سلاسل إمداد'},
+{id:'j16',t:'خريج برنامج إدارة عامة',co:'برنامج خريجي القطاع الحكومي',ch:'حك',cl:'#8f6a1c',city:'الرياض',lvl:'fresh',mode:'full',deg:'بكالوريوس',ago:'قبل 4 أيام',ts:83,feat:false,sal:'8,000 ر.س أثناء البرنامج',dl:'التقديم حتى 8 أغسطس',
+ d:'برنامج تطوير لمدة 12 شهرًا يتنقل فيه الخريج بين إدارات التخطيط والتطوير المؤسسي والاتصال، مع مسار توظيف بعد البرنامج.',
+ req:['بكالوريوس حديث بمعدل 4 من 5 فأعلى','تخرج خلال آخر 24 شهرًا','اجتياز المقابلات والاختبارات','التفرغ التام للبرنامج'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على برنامج الإدارة العامة'},
+{id:'j17',t:'مدير فرع بنكي',co:'مصرف محلي',ch:'مص',cl:'#1c5d8f',city:'أبها',lvl:'lead',mode:'full',deg:'بكالوريوس',ago:'قبل 5 أيام',ts:82,feat:false,sal:'22,000 – 28,000 ر.س',dl:'التقديم حتى 18 أغسطس',
+ d:'قيادة فريق الفرع وتحقيق المستهدفات البيعية والتشغيلية، وضمان جودة الخدمة والامتثال للأنظمة الرقابية.',
+ req:['بكالوريوس مالية أو إدارة','خبرة 6 سنوات في القطاع المصرفي منها سنتان إشرافية','معرفة بأنظمة البنك المركزي السعودي','مهارات قيادة وتحفيز'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة مدير فرع بنكي'},
+{id:'j18',t:'محلل موارد بشرية',co:'مجموعة صحية',ch:'صح',cl:'#5b3f8f',city:'المدينة المنورة',lvl:'masters',mode:'full',deg:'ماجستير',ago:'قبل 5 أيام',ts:81,feat:false,sal:'14,000 – 18,000 ر.س',dl:'التقديم حتى 27 أغسطس',
+ d:'تحليل بيانات القوى العاملة وبناء تقارير الاستقطاب والدوران الوظيفي، ودعم قرارات التخطيط الاستراتيجي للموارد البشرية.',
+ req:['ماجستير موارد بشرية أو تحليلات أعمال','خبرة في People Analytics','إتقان Excel وPower BI','معرفة بأنظمة العمل السعودية'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة محلل موارد بشرية'},
+{id:'j19',t:'مسؤول مبيعات ميداني',co:'شركة أغذية',ch:'أغ',cl:'#a4551f',city:'خميس مشيط',lvl:'fresh',mode:'full',deg:'دبلوم',ago:'قبل 6 أيام',ts:80,feat:false,sal:'5,500 – 7,000 ر.س + عمولات',dl:'التقديم مفتوح',
+ d:'زيارة نقاط البيع في المنطقة وتحقيق مستهدفات التوزيع، وبناء علاقات مع العملاء ومتابعة المخزون.',
+ req:['دبلوم فأعلى','رخصة قيادة سارية','مهارات تفاوض وإقناع','خبرة مبيعات سابقة ميزة'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة مسؤول مبيعات ميداني'},
+{id:'j20',t:'محرر محتوى عربي',co:'منصة إعلامية رقمية',ch:'إع',cl:'#0f6b4a',city:'عن بُعد',lvl:'fresh',mode:'remote',deg:'بكالوريوس',ago:'قبل أسبوع',ts:79,feat:false,sal:'6,500 – 9,000 ر.س',dl:'التقديم حتى 15 أغسطس',
+ d:'كتابة وتحرير محتوى عربي لمنصات رقمية، ومواءمة المحتوى مع معايير SEO وهوية العلامة.',
+ req:['بكالوريوس إعلام أو لغة عربية أو ترجمة','لغة عربية سليمة بلا أخطاء','معرفة بأساسيات SEO','نماذج كتابة سابقة'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة محرر محتوى عربي'},
+{id:'j21',t:'مهندس موقع مدني',co:'مقاول تطوير عمراني',ch:'عم',cl:'#8f6a1c',city:'نيوم - تبوك',lvl:'exp',mode:'full',deg:'بكالوريوس',ago:'قبل أسبوع',ts:78,feat:false,sal:'15,000 – 20,000 ر.س + سكن',dl:'التقديم حتى 30 أغسطس',
+ d:'الإشراف الميداني على أعمال الإنشاءات ومتابعة الجداول الزمنية والجودة والسلامة في الموقع.',
+ req:['بكالوريوس هندسة مدنية مع عضوية الهيئة السعودية للمهندسين','خبرة 4 سنوات في مشاريع البنية التحتية','إجادة AutoCAD وPrimavera','استعداد للعمل في مواقع بعيدة'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة مهندس موقع مدني'},
+{id:'j22',t:'رئيس قسم الامتثال',co:'شركة تأمين',ch:'تأ',cl:'#1c5d8f',city:'الرياض',lvl:'lead',mode:'full',deg:'ماجستير',ago:'قبل أسبوع',ts:77,feat:false,sal:'26,000 – 33,000 ر.س',dl:'التقديم حتى 24 أغسطس',
+ d:'قيادة وظيفة الامتثال ومكافحة غسل الأموال، والتنسيق مع الجهات الرقابية، وبناء برامج التوعية الداخلية.',
+ req:['ماجستير قانون أو مالية أو شهادة CAMS','خبرة 7 سنوات في الامتثال بقطاع مالي','معرفة عميقة بلوائح هيئة التأمين','مهارات إعداد تقارير رقابية'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة رئيس قسم الامتثال'},
+{id:'j23',t:'أخصائي تجربة موظف',co:'شركة اتصالات',ch:'ات',cl:'#5b3f8f',city:'الرياض',lvl:'exp',mode:'hybrid',deg:'بكالوريوس',ago:'قبل أسبوع',ts:76,feat:false,sal:'11,000 – 14,000 ر.س',dl:'التقديم حتى 20 أغسطس',
+ d:'تصميم مبادرات تحسين تجربة الموظف وقياس رضا الموظفين وتحليل نتائج الاستبيانات الدورية.',
+ req:['بكالوريوس موارد بشرية أو علم نفس تنظيمي','خبرة سنتين في مجال قريب','مهارات تصميم استبيانات وتحليلها','حس إبداعي في تصميم المبادرات'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة أخصائي تجربة موظف'},
+{id:'j24',t:'باحث اقتصادي',co:'غرفة تجارية',ch:'غر',cl:'#0f6b4a',city:'جدة',lvl:'masters',mode:'full',deg:'ماجستير',ago:'قبل أسبوعين',ts:75,feat:false,sal:'13,000 – 17,000 ر.س',dl:'التقديم حتى 5 سبتمبر',
+ d:'إعداد تقارير اقتصادية دورية عن قطاعات الأعمال في المنطقة، ودعم مبادرات الغرفة بدراسات وإحصاءات.',
+ req:['ماجستير اقتصاد','خبرة في التحليل الاقتصادي القطاعي','إتقان أدوات إحصائية (Stata أو R)','كتابة تقارير احترافية بالعربية'],
+ apply:'mailto:jobs@example.sa?subject=التقديم على وظيفة باحث اقتصادي'}
+];
+
+/* ===== قراءة الوظائف من جدولك ===== */
+function parseCSV(text){
+  const rows=[];let row=[],cur='',q=false;
+  for(let i=0;i<text.length;i++){
+    const c=text[i];
+    if(q){
+      if(c==='"'){if(text[i+1]==='"'){cur+='"';i++}else q=false}
+      else cur+=c;
+    }else{
+      if(c==='"')q=true;
+      else if(c===','){row.push(cur);cur=''}
+      else if(c==='\n'||c==='\r'){if(cur!==''||row.length){row.push(cur);rows.push(row);row=[];cur=''}}
+      else cur+=c;
+    }
+  }
+  if(cur!==''||row.length){row.push(cur);rows.push(row)}
+  return rows;
+}
+const LVL_MAP={'حديثو التخرج':'fresh','حديث التخرج':'fresh','أصحاب الخبرة':'exp','خبرة':'exp','الماجستير':'masters','ماجستير':'masters','وظائف قيادية':'lead','قيادية':'lead','fresh':'fresh','exp':'exp','masters':'masters','lead':'lead'};
+const MODE_MAP={'دوام كامل':'full','دوام جزئي':'part','تدريب':'intern','عن بعد':'remote','عن بُعد':'remote','هجين':'hybrid','full':'full','part':'part','intern':'intern','remote':'remote','hybrid':'hybrid'};
+const PALETTE=['#0f6b4a','#1c5d8f','#a4551f','#5b3f8f','#8f6a1c'];
+async function loadSheet(){
+  if(!SHEET_URL)return;
+  try{
+    const r=await fetch(SHEET_URL,{cache:'no-store'});
+    if(!r.ok)throw new Error(r.status);
+    const rows=parseCSV(await r.text());
+    if(rows.length<2)return;
+    const head=rows[0].map(h=>h.replace(/\ufeff/g,'').trim());
+    const get=(row,n)=>{const i=head.indexOf(n);return i>-1?String(row[i]||'').trim():''};
+    const out=[];
+    rows.slice(1).forEach((row,i)=>{
+      const t=get(row,'المسمى الوظيفي'); if(!t)return;
+      const co=get(row,'الجهة')||'جهة توظيف';
+      out.push({
+        id:get(row,'المعرف')||('s'+(i+1)),
+        t, co,
+        ch:co.replace(/\s/g,'').slice(0,2)||'م',
+        cl:PALETTE[i%PALETTE.length],
+        city:get(row,'المدينة')||'الرياض',
+        lvl:LVL_MAP[get(row,'المستوى')]||'exp',
+        mode:MODE_MAP[get(row,'نمط العمل')]||'full',
+        deg:get(row,'المؤهل')||'بكالوريوس',
+        sal:get(row,'الراتب')||'حسب الخبرة',
+        dl:get(row,'آخر موعد')||'التقديم مفتوح',
+        ago:get(row,'تاريخ النشر')||'جديدة',
+        feat:/نعم|yes|1/i.test(get(row,'مميزة')),
+        d:get(row,'الوصف')||'',
+        req:get(row,'المتطلبات').split(/؛|;/).map(x=>x.trim()).filter(Boolean),
+        apply:get(row,'رابط التقديم')||'#'
+      });
+    });
+    if(out.length){out.forEach((j,i)=>j.ts=out.length-i);JOBS=out;render();toast('تم تحميل '+out.length+' وظيفة من جدولك ✓')}
+  }catch(e){console.warn('تعذر تحميل جدول الوظائف — تُعرض البيانات المدمجة.',e)}
+}
+
+/* ===== إعلانات الرعاة من الجدول ===== */
+let ADS=[];
+async function loadAds(){
+  if(!ADS_URL)return;
+  try{
+    const r=await fetch(ADS_URL,{cache:'no-store'});
+    if(!r.ok)throw new Error(r.status);
+    const rows=parseCSV(await r.text());
+    if(rows.length<2)return;
+    const head=rows[0].map(h=>h.replace(/\ufeff/g,'').trim());
+    const get=(row,n)=>{const i=head.indexOf(n);return i>-1?String(row[i]||'').trim():''};
+    ADS=rows.slice(1).map(row=>({
+      title:get(row,'العنوان'),
+      text:get(row,'النص'),
+      img:get(row,'الصورة'),
+      link:get(row,'الرابط')||'#',
+      place:(get(row,'المكان')||'home').toLowerCase(),
+      active:/نعم|yes|1/i.test(get(row,'نشط')||'نعم')
+    })).filter(a=>a.title);
+    if(ADS.length)render();
+  }catch(e){console.warn('تعذر تحميل الإعلانات.',e)}
+}
+function adSlot(place){
+  const list=ADS.filter(a=>a.active&&a.place===place);
+  if(list.length){
+    const a=list[Math.floor(Math.random()*list.length)];
+    return `<div class="ad-card rv"><span class="ad-label">إعلان</span><a href="${a.link}" target="_blank" rel="noopener sponsored">${a.img?`<img src="${a.img}" alt="${esc(a.title)}" loading="lazy">`:''}<div><b>${esc(a.title)}</b><p>${esc(a.text)}</p></div></a></div>`;
+  }
+  if(ADSENSE_CLIENT){
+    return `<div class="ad-card"><span class="ad-label">إعلان</span><ins class="adsbygoogle" style="display:block;min-height:90px" data-ad-client="${ADSENSE_CLIENT}" data-ad-format="auto" data-full-width-responsive="true"></ins></div>`;
+  }
+  return '';
+}
+function initAds(){
+  if(!ADSENSE_CLIENT)return;
+  document.querySelectorAll('ins.adsbygoogle:not([data-init])').forEach(el=>{
+    el.dataset.init='1';
+    try{(window.adsbygoogle=window.adsbygoogle||[]).push({})}catch(e){}
+  });
+}
+
+/* =========================================================
+   أدوات
+   ========================================================= */
+const $=s=>document.querySelector(s), app=document.getElementById('app');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store=(()=>{let mem={};try{localStorage.setItem('__t','1');localStorage.removeItem('__t');
+  return{get:k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},
+         set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};}
+ catch(e){return{get:k=>mem[k]??null,set:(k,v)=>{mem[k]=v}};}})();
+
+let saved = store.get('mk_saved')||[];
+let apps = store.get('mk_apps')||[];
+const APP_STATUS={applied:'قدّمت',interview:'مقابلة',offer:'استلمت عرضًا',rejected:'اعتذروا'};
+function saveApps(){store.set('mk_apps',apps)}
+window.setAppStatus=(id,st)=>{const a=apps.find(x=>x.id===id);if(a){a.status=st;saveApps();toast('حُدّثت الحالة: '+APP_STATUS[st]);render()}};
+window.removeApp=id=>{apps=apps.filter(x=>x.id!==id);saveApps();toast('أُزيلت من تقديماتك');render()};
+window.markApplied=id=>{if(!apps.find(x=>x.id===id)){apps.unshift({id,status:'applied',ts:new Date().toLocaleDateString('ar-SA')});saveApps();toast('سُجّلت ضمن تقديماتك — تابعها من صفحة تقديماتي')}render()};
+
+/* المقارنة — حتى 3 وظائف */
+let cmp=store.get('mk_cmp')||[];
+function saveCmp(){store.set('mk_cmp',cmp);renderCmpBar()}
+window.toggleCmp=id=>{
+  if(cmp.includes(id)){cmp=cmp.filter(x=>x!==id)}
+  else{if(cmp.length>=3){toast('تقدر تقارن 3 وظائف كحد أقصى');return}cmp=[...cmp,id]}
+  saveCmp();
+  document.querySelectorAll(`[data-cmp="${id}"]`).forEach(b=>b.classList.toggle('on',cmp.includes(id)));
+  if(location.hash.startsWith('#/compare'))render();
+};
+window.clearCmp=()=>{cmp=[];saveCmp();render()};
+function renderCmpBar(){
+  const bar=document.getElementById('cmpBar');
+  document.body.classList.toggle('has-cmp',cmp.length>0);
+  if(!cmp.length){bar.innerHTML='';return}
+  const names=cmp.map(id=>JOBS.find(j=>j.id===id)?.t).filter(Boolean).join(' • ');
+  bar.innerHTML=`<div class="cmp-bar"><div class="wrap"><b style="font-family:var(--disp)">مقارنة (${cmp.length}/3)</b><span class="cmp-names">${esc(names)}</span><a class="btn btn-gold" href="#/compare" style="padding:9px 18px">قارن الآن</a><button class="btn" style="padding:9px 14px;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35)" onclick="clearCmp()">مسح</button></div></div>`;
+}
+function toggleSave(id){
+  saved = saved.includes(id) ? saved.filter(x=>x!==id) : [...saved,id];
+  store.set('mk_saved',saved); updateSavedCount();
+  document.querySelectorAll(`[data-heart="${id}"]`).forEach(b=>b.classList.toggle('on',saved.includes(id)));
+  toast(saved.includes(id)?'أُضيفت إلى المحفوظات':'أُزيلت من المحفوظات');
+  if(location.hash.startsWith('#/saved')) render();
+}
+function updateSavedCount(){$('#savedCount').textContent=saved.length}
+function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(t._x);t._x=setTimeout(()=>t.classList.remove('show'),2400)}
+function setMeta(title,desc){
+  document.title=title;
+  document.querySelector('meta[name="description"]').setAttribute('content',desc);
+  document.querySelector('meta[property="og:title"]').setAttribute('content',title);
+  document.querySelector('meta[property="og:description"]').setAttribute('content',desc);
+}
+function countBy(lvl){return JOBS.filter(j=>j.lvl===lvl).length}
+function regionOf(city){for(const[r,cs]of Object.entries(REGIONS))if(cs.includes(city))return r;return null}
+const svgPin='<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:14px;height:14px"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>';
+const svgHeart='<svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.6"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>';
+const svgSal='<svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg>';
+const svgCheck='<svg class="icon" style="width:15px;height:15px" viewBox="0 0 24 24" fill="none" stroke="var(--green)" stroke-width="2.5" stroke-linecap="round"><path d="m5 13 4 4L19 7"/></svg>';
+const cityOptions=sel=>Object.entries(REGIONS).map(([r,cs])=>`<optgroup label="${r}">${cs.map(c=>`<option ${sel===c?'selected':''}>${c}</option>`).join('')}</optgroup>`).join('');
+
+/* Reveal on scroll */
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');obs.unobserve(e.target)}}),{threshold:.08});
+function observe(){document.querySelectorAll('.rv:not(.in)').forEach(el=>obs.observe(el))}
+
+/* Count-up */
+function countUp(){
+  document.querySelectorAll('[data-count]').forEach(el=>{
+    const target=+el.dataset.count, dur=900, t0=performance.now();
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=target;return}
+    (function tick(t){const p=Math.min(1,(t-t0)/dur);el.textContent=Math.round(target*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(tick)})(t0);
+  });
+}
+
+function jobCard(j,opts){
+  const score=(opts&&typeof opts==='object')?opts.score:null;
+  return `<article class="job-card rv ${j.feat?'feat':''}">
+    <button class="heart ${saved.includes(j.id)?'on':''}" data-heart="${j.id}" onclick="toggleSave('${j.id}')" aria-label="حفظ الوظيفة">${svgHeart}</button>
+    <button class="cmp-toggle ${cmp.includes(j.id)?'on':''}" data-cmp="${j.id}" onclick="toggleCmp('${j.id}')" aria-label="أضف للمقارنة" title="أضف للمقارنة"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3 4 7l4 4M4 7h16M16 21l4-4-4-4M20 17H4"/></svg></button>
+    ${score!=null?`<span class="match-badge">ملاءمة ${score}%</span>`:''}
+    <div class="job-top">
+      <span class="logo-chip" style="background:${j.cl}">${j.ch}</span>
+      <div><h3><a href="#/job/${j.id}">${esc(j.t)}</a></h3><div class="co">${esc(j.co)}</div></div>
+    </div>
+    <div class="sal">${svgSal}${esc(j.sal)}</div>
+    <div class="tags">
+      ${j.feat?'<span class="tag gold">★ مميّزة</span>':''}
+      ${apps.find(a=>a.id===j.id)?'<span class="tag" style="color:var(--green);font-weight:700">✓ قدّمت</span>':''}
+      <span class="tag">${svgPin}${esc(j.city)}</span>
+      <span class="tag">${MODES[j.mode]}</span>
+      <span class="tag">${esc(j.deg)}</span>
+      <span class="tag">${LEVELS[j.lvl]}</span>
+    </div>
+    <div class="job-foot">
+      <span class="time">${esc(j.ago)}</span>
+      <a href="#/job/${j.id}">عرض التفاصيل <svg class="icon" style="width:14px;height:14px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+    </div>
+  </article>`;
+}
+
+/* =========================================================
+   الرئيسية
+   ========================================================= */
+function viewHome(params){
+  setMeta('مسارك | فرص تناسب مرحلتك المهنية','منصة سعودية للوظائف وبرامج الخريجين وفرص أصحاب الخبرة وحملة الماجستير — بحث حقيقي حسب المدينة والمنطقة والمرحلة المهنية.');
+  const q=params.get('q')||'', city=params.get('city')||'', lvl=params.get('lvl')||'', region=params.get('region')||'', mode=params.get('mode')||'', sort=params.get('sort')||'new', featOnly=params.get('feat')==='1';
+
+  let list=JOBS.filter(j=>
+    (!q || (j.t+j.co+j.d).includes(q)) &&
+    (!city || j.city===city) &&
+    (!lvl || j.lvl===lvl) &&
+    (!region || (REGIONS[region]||[]).includes(j.city)) &&
+    (!mode || j.mode===mode) &&
+    (!featOnly || j.feat)
+  );
+  list=[...list].sort((a,b)=> sort==='feat' ? (b.feat-a.feat)||(b.ts-a.ts) : b.ts-a.ts);
+
+  const total=JOBS.length, employers=new Set(JOBS.map(j=>j.co)).size;
+  const filtered = q||city||lvl||region||mode||featOnly;
+  const keep=()=>{const p=new URLSearchParams();if(q)p.set('q',q);if(city)p.set('city',city);if(lvl)p.set('lvl',lvl);if(region)p.set('region',region);if(mode)p.set('mode',mode);if(featOnly)p.set('feat','1');return p};
+
+  /* شاهدتها مؤخرًا */
+  const recent=(store.get('mk_recent')||[]).map(id=>JOBS.find(j=>j.id===id)).filter(Boolean);
+  const recentHtml=(!filtered&&recent.length)?`<section aria-label="شاهدتها مؤخرًا"><div class="sec-head"><div><span class="eyebrow">أكمل من حيث توقفت</span><h2>شاهدتها مؤخرًا</h2></div></div><div class="jobs-grid">${recent.map(jobCard).join('')}</div></section>`:'';
+
+  /* متوسط الرواتب حسب المرحلة — محسوب من البيانات */
+  const salMid=s=>{const ns=(String(s).match(/[\d,]{4,}/g)||[]).map(x=>+x.replace(/,/g,''));return ns.length?(ns.length>1?(ns[0]+ns[1])/2:ns[0]):null};
+  const avgs=LEVEL_ORDER.map(k=>{const ms=JOBS.filter(j=>j.lvl===k).map(j=>salMid(j.sal)).filter(Boolean);return{k,v:ms.length?Math.round(ms.reduce((a,b)=>a+b,0)/ms.length):0}});
+  const maxAvg=Math.max(...avgs.map(a=>a.v),1);
+  const insightHtml=`<section aria-label="متوسط الرواتب"><div class="sec-head"><div><span class="eyebrow">شفافية الرواتب</span><h2>متوسط الرواتب حسب المرحلة</h2></div></div><div class="stat insight rv" style="text-align:start;padding:24px">${avgs.map(a=>`<div class="ins-row"><b>${LEVELS[a.k]}</b><div class="ins-bar"><div class="ins-fill" style="width:${Math.round(a.v/maxAvg*100)}%"></div></div><span>≈ ${a.v.toLocaleString('en-US')} ر.س</span></div>`).join('')}</div><p class="demo-note">محسوب من نطاقات الرواتب المعلنة في الفرص المعروضة حاليًا.</p></section>`;
+
+  /* الملف المهني — مطابقة ذكية على الجهاز */
+  const KW=['بيانات','تسويق','مالية','تقنية','برمجيات','موارد بشرية','هندسة','إعلام','إدارة','أمن سيبراني'];
+  const prof=store.get('mk_profile')||null;
+  const matchScore=(j,p)=>{
+    let sc=0;
+    if(p.lvl&&j.lvl===p.lvl)sc+=40;
+    if(p.region){if((REGIONS[p.region]||[]).includes(j.city))sc+=30;else if(j.mode==='remote')sc+=20}
+    else if(j.mode==='remote')sc+=10;
+    if(p.kw&&p.kw.length){const txt=j.t+' '+j.d+' '+j.req.join(' ');if(p.kw.some(k=>txt.includes(k)))sc+=30}
+    return Math.min(sc,100);
+  };
+  const matched=prof?JOBS.map(j=>({j,s:matchScore(j,prof)})).filter(x=>x.s>=40).sort((a,b)=>b.s-a.s).slice(0,6):[];
+  const editBtn=`<button class="mini-btn" onclick="const c=document.getElementById('setupCard');c.style.display='grid';c.scrollIntoView({behavior:'smooth'})">عدّل ملفك</button>`;
+  const profileHtml= filtered ? '' : `
+    <section aria-label="الملف المهني" style="padding-top:6px">
+      <div class="setup rv" id="setupCard" style="${prof?'display:none':''}">
+        <div><span class="eyebrow on-dark">مطابقة ذكية · على جهازك فقط</span><h3 style="margin-top:8px">خصّص تجربتك — نرشّح لك الأنسب</h3><p style="opacity:.8;font-size:14px">اختياراتك تُحفظ محليًا ولا تُرسل لأي جهة، وتقدر تعدّلها متى شئت.</p></div>
+        <div class="f-row3">
+          <div><label class="slabel" for="prLvl">مرحلتك المهنية</label><select id="prLvl"><option value="">—</option>${LEVEL_ORDER.map(k=>`<option value="${k}" ${prof&&prof.lvl===k?'selected':''}>${LEVELS[k]}</option>`).join('')}</select></div>
+          <div><label class="slabel" for="prRegion">منطقتك</label><select id="prRegion"><option value="">كل المناطق</option>${Object.keys(REGIONS).map(r=>`<option ${prof&&prof.region===r?'selected':''}>${r}</option>`).join('')}</select></div>
+        </div>
+        <div><label class="slabel">اهتماماتك</label><div class="kw-chips">${KW.map(k=>`<button type="button" class="kw ${prof&&prof.kw&&prof.kw.includes(k)?'on':''}" data-kw="${k}">${k}</button>`).join('')}</div></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn btn-gold" id="saveProf">احفظ ورشّح لي</button>${prof?'<button class="btn" style="background:rgba(255,255,255,.12);color:#fff" id="clearProf">حذف الملف</button>':''}</div>
+      </div>
+      ${prof?`
+      <div class="sec-head" style="margin-top:${matched.length?'26px':'0'}"><div><span class="eyebrow">حسب ملفك المهني</span><h2>مرشّحة لك</h2></div>${editBtn}</div>
+      ${matched.length?`<div class="jobs-grid">${matched.map(m=>jobCard(m.j,{score:m.s})).join('')}</div>`:`<div class="empty"><b>لا توجد ترشيحات مطابقة حاليًا</b>وسّع اهتماماتك أو غيّر المنطقة من «عدّل ملفك».</div>`}`:''}
+    </section>`;
+
+  app.innerHTML=`
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow on-dark">منصة توظيف سعودية · 13 منطقة</span>
+        <h1>فرصتك المناسبة تبدأ من <em>مسارك</em></h1>
+        <p class="lead">وظائف مصنّفة حسب مرحلتك المهنية — من أول تدريب بعد التخرج إلى المناصب القيادية — في كل مدن ومحافظات المملكة.</p>
+        <div class="quick-chips">
+          <a class="qchip" href="#/?lvl=fresh">⚑ لحديثي التخرج</a>
+          <a class="qchip" href="#/?mode=remote">⌂ وظائف عن بُعد</a>
+          <a class="qchip" href="#/?feat=1">★ الفرص المميّزة</a>
+          <a class="qchip" href="#/?lvl=masters">◈ لحملة الماجستير</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 420 250">
+          <path class="path-line" d="M30 210 C 120 210, 110 100, 200 100 C 290 100, 260 170, 330 150 C 375 138, 385 90, 395 55"/>
+          <g class="path-stop"><circle cx="30" cy="210" r="8" fill="#fff"/><text x="14" y="238">تخرّج</text></g>
+          <g class="path-stop"><circle cx="200" cy="100" r="8" fill="#fff"/><text x="184" y="80">خبرة</text></g>
+          <g class="path-stop"><circle cx="330" cy="150" r="8" fill="#fff"/><text x="305" y="180">ماجستير</text></g>
+          <g class="path-stop"><circle cx="395" cy="55" r="10" fill="#E8B045" class="glow"/><text x="372" y="32">قيادة</text></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="search-shell">
+      <form class="search" id="searchForm" role="search" aria-label="البحث عن وظيفة">
+        <div><label for="fQ">المسمى الوظيفي</label><input id="fQ" name="q" value="${esc(q)}" list="titleList" placeholder="مثال: محلل بيانات (اضغط / للبحث السريع)"><datalist id="titleList">${[...new Set(JOBS.map(j=>j.t))].map(t=>`<option value="${t}">`).join('')}</datalist></div>
+        <div><label for="fCity">المدينة</label><select id="fCity" name="city"><option value="">كل المدن</option>${cityOptions(city)}<option ${city==='عن بُعد'?'selected':''}>عن بُعد</option></select></div>
+        <div><label for="fLvl">المستوى المهني</label><select id="fLvl" name="lvl"><option value="">كل المستويات</option>${Object.entries(LEVELS).map(([k,v])=>`<option value="${k}" ${lvl===k?'selected':''}>${v}</option>`).join('')}</select></div>
+        <button class="btn btn-g" type="submit"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4-4"/></svg> ابحث عن وظيفة</button>
+      </form>
+    </div>
+
+    <div class="levels">
+      ${Object.entries(LEVELS).map(([k,v])=>`
+      <a class="level-card rv" href="#/?lvl=${k}">
+        <span class="ic"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${
+          k==='fresh'?'<path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/>':
+          k==='exp'?'<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>':
+          k==='masters'?'<path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/>':
+          '<path d="M6 21V9l6-6 6 6v12"/><path d="M10 21v-6h4v6"/>'
+        }</svg></span>
+        <span><b>${v}</b><span>${countBy(k)} فرصة معروضة</span></span>
+      </a>`).join('')}
+    </div>
+
+    ${profileHtml}
+
+    <section id="jobs">
+      <div class="sec-head">
+        <div><span class="eyebrow">${filtered?'نتائج البحث':'فرص مختارة لك'}</span><h2>${filtered?`${list.length} فرصة مطابقة`:'أحدث الوظائف'}</h2></div>
+        ${filtered?'<a class="btn btn-o" href="#/">مسح الفلاتر</a>':''}
+      </div>
+      <div class="toolbar" role="group" aria-label="الترتيب والتصفية السريعة">
+        <span class="muted" style="font-size:13px;font-weight:700">رتّب:</span>
+        <button class="tbtn ${sort!=='feat'?'on':''}" data-sort="new">الأحدث</button>
+        <button class="tbtn ${sort==='feat'?'on':''}" data-sort="feat">المميّزة أولًا</button>
+        <span style="width:10px"></span>
+        <button class="tbtn ${mode==='remote'?'on':''}" data-tmode="remote">عن بُعد</button>
+        <button class="tbtn ${mode==='intern'?'on':''}" data-tmode="intern">تدريب</button>
+        <button class="tbtn ${mode==='hybrid'?'on':''}" data-tmode="hybrid">هجين</button>
+      </div>
+      ${list.length?`<div class="jobs-grid">${list.map(jobCard).join('')}</div>`:
+        `<div class="empty"><b>لا توجد فرص مطابقة لبحثك حاليًا</b>جرّب توسيع المدينة أو تغيير المستوى المهني، أو <a href="#/" style="color:var(--green);font-weight:700">استعرض كل الفرص</a>.</div>`}
+    </section>
+
+    ${adSlot('home')}
+
+    ${recentHtml}
+
+    <section aria-label="تصفح حسب المنطقة">
+      <div class="sec-head"><div><span class="eyebrow">من الرياض إلى جازان</span><h2>تصفّح حسب المنطقة</h2></div></div>
+      <div class="regions">
+        ${Object.keys(REGIONS).map(r=>{
+          const n=JOBS.filter(j=>REGIONS[r].includes(j.city)).length;
+          return `<a class="region-chip rv" href="#/?region=${encodeURIComponent(r)}">${r.replace('منطقة ','').replace('المنطقة ','')} <small>${n||'—'}</small></a>`;
+        }).join('')}
+        <a class="region-chip rv" href="#/?mode=remote">عن بُعد <small>${JOBS.filter(j=>j.mode==='remote').length}</small></a>
+      </div>
+    </section>
+
+    <section aria-label="نظرة على المنصة">
+      <div class="sec-head"><h2>نظرة سريعة على المنصة</h2></div>
+      <div class="stats">
+        <div class="stat rv"><b data-count="${total}">0</b><span>فرصة معروضة</span></div>
+        <div class="stat rv"><b data-count="${employers}">0</b><span>جهة توظيف</span></div>
+        <div class="stat rv"><b data-count="13">0</b><span>منطقة مغطاة</span></div>
+        <div class="stat rv"><b data-count="4">0</b><span>مراحل مهنية</span></div>
+      </div>
+      <p class="demo-note">الأرقام أعلاه محسوبة مباشرة من الوظائف المعروضة في هذه النسخة التجريبية.</p>
+    </section>
+
+    ${insightHtml}
+
+    <section>
+      <div class="cta rv">
+        <div><h2>استقبل الوظائف المناسبة لك</h2><p>سجّل بريدك لتصلك تنبيهات حسب تخصصك ومستواك المهني.</p></div>
+        <form id="alertForm">
+          <input type="email" id="alertEmail" placeholder="بريدك الإلكتروني" required aria-label="البريد الإلكتروني">
+          <button class="btn btn-gold" type="submit">فعّل التنبيهات</button>
+        </form>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="cta light rv">
+        <div><span class="eyebrow">للشركات وجهات التوظيف</span><h2 style="margin-top:8px">ابحث عن الكفاءات المناسبة</h2><p class="muted">أضف فرصتك، حدّد الفئة المستهدفة، ووصل إعلانك إلى الباحثين المناسبين.</p></div>
+        <a class="btn btn-g" href="#/employers">أعلن عن وظيفة</a>
+      </div>
+    </section>
+  </div>`;
+
+  $('#searchForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const p=new URLSearchParams();
+    const q2=$('#fQ').value.trim(), c=$('#fCity').value, l=$('#fLvl').value;
+    if(q2)p.set('q',q2); if(c)p.set('city',c); if(l)p.set('lvl',l);
+    location.hash='#/'+(p.toString()?'?'+p.toString():'');
+  });
+  document.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{const p=keep();if(b.dataset.sort==='feat')p.set('sort','feat');else p.delete('sort');location.hash='#/?'+p.toString()+'#jobs'}));
+  document.querySelectorAll('[data-tmode]').forEach(b=>b.addEventListener('click',()=>{const p=keep();if(mode===b.dataset.tmode)p.delete('mode');else p.set('mode',b.dataset.tmode);if(sort==='feat')p.set('sort','feat');location.hash='#/?'+p.toString()+'#jobs'}));
+  $('#alertForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    const em=$('#alertEmail').value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)){toast('اكتب بريدًا إلكترونيًا صحيحًا');return}
+    const subs=store.get('mk_alerts')||[]; if(!subs.includes(em))subs.push(em); store.set('mk_alerts',subs);
+    e.target.reset();
+    toast('سُجّل بريدك محليًا — سيُفعّل الإرسال عند ربط خدمة البريد');
+  });
+  document.querySelectorAll('.kw').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('on')));
+  const sp=document.getElementById('saveProf');
+  if(sp)sp.addEventListener('click',()=>{
+    const p={lvl:document.getElementById('prLvl').value,region:document.getElementById('prRegion').value,kw:[...document.querySelectorAll('.kw.on')].map(b=>b.dataset.kw)};
+    store.set('mk_profile',p);toast('حُفظ ملفك المهني — هذي ترشيحاتك');render();
+  });
+  const cpf=document.getElementById('clearProf');
+  if(cpf)cpf.addEventListener('click',()=>{store.set('mk_profile',null);toast('حُذف الملف المهني');render()});
+  observe();countUp();
+}
+
+/* =========================================================
+   تفاصيل الوظيفة
+   ========================================================= */
+function viewJob(id){
+  const j=JOBS.find(x=>x.id===id);
+  if(!j){app.innerHTML=`<div class="wrap"><div class="empty" style="margin:60px 0"><b>الوظيفة غير موجودة</b>ربما انتهت أو أُزيلت. <a href="#/" style="color:var(--green);font-weight:700">عد إلى قائمة الوظائف</a>.</div></div>`;setMeta('الوظيفة غير موجودة | مسارك','هذه الوظيفة لم تعد متاحة.');return}
+  setMeta(`${j.t} — ${j.co} | مسارك`,`وظيفة ${j.t} لدى ${j.co} في ${j.city} — ${LEVELS[j.lvl]}، ${MODES[j.mode]}، ${j.sal}.`);
+  const similar=JOBS.filter(x=>x.id!==j.id&&(x.lvl===j.lvl||x.city===j.city)).slice(0,3);
+  const reg=regionOf(j.city);
+  /* شوهدت مؤخرًا */
+  let recent=store.get('mk_recent')||[];recent=[id,...recent.filter(x=>x!==id)].slice(0,6);store.set('mk_recent',recent);
+  /* بيانات منظمة JobPosting لمحركات البحث */
+  document.getElementById('jobld')?.remove();
+  const ld=document.createElement('script');ld.type='application/ld+json';ld.id='jobld';
+  ld.textContent=JSON.stringify({"@context":"https://schema.org","@type":"JobPosting",title:j.t,description:j.d,datePosted:"2026-07",hiringOrganization:{"@type":"Organization",name:j.co},jobLocation:{"@type":"Place",address:{"@type":"PostalAddress",addressLocality:j.city,addressCountry:"SA"}},employmentType:MODES[j.mode],baseSalary:j.sal});
+  document.head.appendChild(ld);
+  app.innerHTML=`<div class="wrap">
+  <p class="crumb"><a href="#/">الوظائف</a>${reg?` ‹ <a href="#/?region=${encodeURIComponent(reg)}">${reg}</a>`:''} ‹ ${esc(j.t)}</p>
+  <div class="detail">
+    <div class="detail-main">
+      <div class="job-top" style="margin-bottom:6px">
+        <span class="logo-chip" style="background:${j.cl};width:58px;height:58px;font-size:17px">${j.ch}</span>
+        <div><span class="eyebrow">${LEVELS[j.lvl]}</span><h1>${esc(j.t)}</h1><div class="co" style="font-size:15px">${esc(j.co)}</div></div>
+      </div>
+      <div class="mini-path" aria-label="موقع الوظيفة على المسار المهني">
+        ${LEVEL_ORDER.map(k=>`<div class="mp-node ${k===j.lvl?'hit':''}"><span class="mp-dot"></span><span>${LEVELS[k]}</span></div>`).join('')}
+      </div>
+      <div class="tags" style="margin:12px 0 4px">
+        ${j.feat?'<span class="tag gold">★ مميّزة</span>':''}
+        <span class="tag">${svgPin}${esc(j.city)}</span>
+        <span class="tag">${MODES[j.mode]}</span>
+        <span class="tag">${esc(j.deg)}</span>
+        <span class="tag">${esc(j.ago)}</span>
+      </div>
+      <h2>عن الدور</h2><p class="muted">${esc(j.d)}</p>
+      <h2>أهم المتطلبات</h2><ul class="muted">${j.req.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>
+      <div class="notice warn" style="margin-top:22px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3h.01"/></svg><span>هذه فرصة توضيحية ضمن نسخة المعاينة. عند تشغيل مصادر التوظيف، سيقودك زر التقديم إلى الرابط الرسمي للجهة مباشرة.</span></div>
+    </div>
+    <aside class="aside">
+      <div class="sal" style="font-size:16px">${svgSal}${esc(j.sal)}</div>
+      <div class="kv"><b>المدينة</b><span>${esc(j.city)}</span></div>
+      <div class="kv"><b>نمط العمل</b><span>${MODES[j.mode]}</span></div>
+      <div class="kv"><b>المؤهل</b><span>${esc(j.deg)}</span></div>
+      <div class="kv" style="border:none"><b>آخر موعد</b><span>${esc(j.dl)}</span></div>
+      <a class="btn btn-g" href="${j.apply}">قدّم عبر المصدر الرسمي</a>
+      <button class="btn btn-o" data-heart="${j.id}" onclick="toggleSave('${j.id}')" style="${saved.includes(j.id)?'background:var(--green-t)':''}">${saved.includes(j.id)?'محفوظة ✓':'احفظ الوظيفة'}</button>
+      ${apps.find(a=>a.id===j.id)?`<div class="notice info" style="padding:10px 14px;font-size:13.5px">✓ سجّلتها ضمن تقديماتك — <a href="#/applications" style="font-weight:700;text-decoration:underline">تابع الحالة</a></div>`:`<button class="btn btn-o" onclick="markApplied('${j.id}')">سجّل أني قدّمت ✍</button>`}
+      <div class="share-row" aria-label="مشاركة الفرصة">
+        <a class="btn btn-o" id="waShare" target="_blank" rel="noopener">واتساب</a>
+        <a class="btn btn-o" id="xShare" target="_blank" rel="noopener">منصة X</a>
+        <button class="btn btn-o" id="shareBtn">نسخ الرابط</button>
+      </div>
+    </aside>
+  </div>
+  ${adSlot('job')}
+  ${similar.length?`<section><div class="sec-head"><h2>فرص مشابهة</h2></div><div class="jobs-grid">${similar.map(jobCard).join('')}</div></section>`:''}
+  </div>`;
+  const shareTxt=encodeURIComponent(`${j.t} — ${j.co} | مسارك`), shareUrl=encodeURIComponent(location.href);
+  $('#waShare').href=`https://wa.me/?text=${shareTxt}%0A${shareUrl}`;
+  $('#xShare').href=`https://twitter.com/intent/tweet?text=${shareTxt}&url=${shareUrl}`;
+  $('#shareBtn').addEventListener('click',async()=>{
+    const url=location.href;
+    try{
+      if(navigator.share){await navigator.share({title:`${j.t} — ${j.co}`,url});return}
+      await navigator.clipboard.writeText(url);toast('نُسخ رابط الفرصة');
+    }catch(e){toast('انسخ الرابط من شريط العنوان')}
+  });
+  observe();
+}
+
+function viewSaved(){
+  setMeta('المحفوظات | مسارك','الوظائف التي حفظتها للرجوع إليها لاحقًا.');
+  const list=JOBS.filter(j=>saved.includes(j.id));
+  app.innerHTML=`<div class="wrap">
+  <div class="page-hero"><span class="eyebrow">قائمتك الخاصة</span><h1>الوظائف المحفوظة</h1>
+  <p>تُحفظ القائمة على هذا الجهاز. عند تفعيل الحسابات ستتزامن محفوظاتك عبر أجهزتك.</p></div>
+  <section>${list.length?`<div class="jobs-grid">${list.map(jobCard).join('')}</div>`:
+   `<div class="empty"><b>ما حفظت أي وظيفة بعد</b>اضغط رمز القلب على أي فرصة لتضيفها هنا. <a href="#/" style="color:var(--green);font-weight:700">استعرض الوظائف</a>.</div>`}</section></div>`;
+  observe();
+}
+
+function viewGrad(){
+  setMeta('دليل برامج الخريجين | مسارك','أنواع برامج حديثي التخرج في السعودية مع روابط رسمية وفرص فعلية.');
+  const cards=[
+    {t:'برامج تطوير الخريجين',d:'برامج تمتد عادة عدة أشهر وتجمع بين التدريب العملي والتناوب بين الإدارات والتوجيه المهني.',tags:['حديثو التخرج','دوام كامل','تطوير مهني'],link:'#/?lvl=fresh',lt:'استعرض فرص الخريجين'},
+    {t:'تمهير — التدريب على رأس العمل',d:'برنامج حكومي لاكتساب الخبرة العملية لدى منشآت القطاع الخاص وغير الربحي مع مكافأة شهرية.',tags:['تدريب','خبرة أولى','مكافأة'],link:'https://www.hrdf.org.sa',lt:'الموقع الرسمي لهدف ↗',ext:true},
+    {t:'التدريب التعاوني',d:'تجربة عملية مرتبطة بالخطة الدراسية تساعد الطالب على تطبيق ما تعلمه قبل التخرج.',tags:['طلاب','جامعات','تدريب'],link:'#/?mode=intern',lt:'فرص التدريب المتاحة'},
+    {t:'برامج التقنية والبيانات',d:'مسارات موجهة للبرمجة وتحليل البيانات والأمن السيبراني وإدارة المنتجات الرقمية.',tags:['تقنية','بيانات','رقمي'],link:'#/?q=بيانات',lt:'وظائف التقنية والبيانات'},
+    {t:'برامج الأعمال والإدارة',d:'فرص في المالية والموارد البشرية والتسويق والمبيعات وسلاسل الإمداد وتطوير الأعمال.',tags:['إدارة','مالية','تسويق'],link:'#/?q=إدارة',lt:'وظائف الأعمال والإدارة'},
+    {t:'كيف تستعد قبل التقديم؟',d:'جهّز سيرة ذاتية مختصرة، راجع متطلبات البرنامج، وتدرّب على المقابلات والاختبارات المهنية.',tags:['سيرة ذاتية','مقابلة','اختبارات'],link:'#/career-tips',lt:'اقرأ النصائح المهنية'}
+  ];
+  app.innerHTML=`<div class="wrap">
+  <div class="page-hero"><span class="eyebrow">بداية مهنية أقوى</span><h1>دليل برامج الخريجين</h1>
+  <p>تعرّف على أهم أنواع الفرص المصممة للطلاب وحديثي التخرج، واختر المسار الذي يناسب مرحلتك.</p></div>
+  <section><div class="guide-grid">
+  ${cards.map(c=>`<article class="guide rv"><h3>${c.t}</h3><p class="muted" style="font-size:14.5px">${c.d}</p>
+   <div class="tags">${c.tags.map(t=>`<span class="tag">${t}</span>`).join('')}</div>
+   <a class="more" href="${c.link}" ${c.ext?'target="_blank" rel="noopener"':''}>${c.lt}</a></article>`).join('')}
+  </div></section>
+  <section><div class="cta light rv">
+    <div><h2>ابدأ من الفرص المتاحة</h2><p class="muted">استعرض ${countBy('fresh')} فرص مخصصة لحديثي التخرج الآن.</p></div>
+    <a class="btn btn-g" href="#/?lvl=fresh">فرص حديثي التخرج</a>
+  </div></section></div>`;
+  observe();
+}
+
+function viewMasters(){
+  setMeta('وظائف الماجستير | مسارك','فرص مخصصة لحملة الماجستير في السعودية — بحث، سياسات، تحليل، وتدريس.');
+  const list=JOBS.filter(j=>j.lvl==='masters');
+  app.innerHTML=`<div class="wrap">
+  <div class="page-hero"><span class="eyebrow">لحملة الدراسات العليا</span><h1>وظائف الماجستير</h1>
+  <p>أدوار تستثمر خلفيتك البحثية والتحليلية: مراكز أبحاث، صناديق استثمار، تعليم عالٍ، وتحليلات متقدمة.</p></div>
+  <section><div class="jobs-grid">${list.map(jobCard).join('')}</div></section>
+  <section><div class="cta rv"><div><h2>تبحث عن مستوى آخر؟</h2><p>استخدم فلتر المستوى المهني للوصول لكل الفئات.</p></div><a class="btn btn-gold" href="#/">كل الوظائف</a></div></section></div>`;
+  observe();
+}
+
+function viewTips(){
+  setMeta('نصائح مهنية | مسارك','نصائح عملية للسيرة الذاتية والمقابلات والتفاوض على الراتب في سوق العمل السعودي.');
+  const READY=[
+    ['r1','سيرتي الذاتية في صفحة إلى صفحتين بصيغة PDF'],
+    ['r2','ملخص افتتاحي من سطرين بأبرز إنجاز رقمي'],
+    ['r3','عدّلت الكلمات المفتاحية لتطابق إعلان الوظيفة'],
+    ['r4','بريدي الإلكتروني احترافي وواضح'],
+    ['r5','حساب لينكدإن محدث بصورة وعنوان مهني'],
+    ['r6','جهّزت 3 قصص STAR للمقابلات السلوكية'],
+    ['r7','بحثت عن متوسط رواتب دوري في مدينتي'],
+    ['r8','جهّزت أسئلة أطرحها على الجهة نهاية المقابلة'],
+    ['r9','راجعت حساباتي العامة في المنصات الاجتماعية'],
+    ['r10','عندي جدول لمتابعة تقديماتي وتواريخها']
+  ];
+  let done=store.get('mk_ready')||[];
+  const readyHtml=`<section style="padding-bottom:10px"><div class="sec-head"><div><span class="eyebrow">أداة تفاعلية</span><h2>اختبر جاهزيتك للتقديم</h2></div></div>
+  <div class="ready rv">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px"><b id="rdPct" style="font-family:var(--disp);font-size:24px;color:var(--green)">0%</b><span class="muted" id="rdMsg" style="font-size:14px"></span></div>
+    <div class="ready-bar"><div class="ready-fill" id="rdFill" style="width:0%"></div></div>
+    <div style="display:grid;gap:8px">${READY.map(([id,t])=>`<label class="${done.includes(id)?'done':''}"><input type="checkbox" data-rd="${id}" ${done.includes(id)?'checked':''}><span>${t}</span></label>`).join('')}</div>
+    <button class="mini-btn" id="rdReset" style="justify-self:start">إعادة الضبط</button>
+    <p class="muted" style="font-size:12.5px">تقدّمك محفوظ على جهازك — ارجع له قبل كل تقديم.</p>
+  </div></section>`;
+  const tips=[
+    {t:'سيرة ذاتية في صفحة واحدة',d:'ابدأ بملخص من سطرين يوضح تخصصك وأبرز إنجاز رقمي. رتّب الخبرات من الأحدث، واستخدم أفعالًا قوية: "قُدت"، "طوّرت"، "خفّضت". احذف كل ما لا يخدم الوظيفة المستهدفة.'},
+    {t:'كلمات مفتاحية تعبر أنظمة الفرز',d:'أغلب الجهات الكبيرة تستخدم أنظمة ATS. انسخ المتطلبات الأساسية من الإعلان وادمجها بصياغتك في السيرة — بلا حشو ولا كذب.'},
+    {t:'استعد للمقابلة بطريقة STAR',d:'لكل سؤال سلوكي، جهّز قصة: الموقف، المهمة، الإجراء، النتيجة. ثلاث قصص قوية تغطي أغلب الأسئلة.'},
+    {t:'التفاوض على الراتب',d:'لا تذكر رقمًا أولًا إن أمكن. ابحث عن متوسطات السوق لدورك ومدينتك، وقدّم نطاقًا مبنيًا على بيانات، وفاوض على الحزمة كاملة: بدلات، تدريب، مرونة.'},
+    {t:'ابنِ حضورك على لينكدإن',d:'صورة احترافية، عنوان يصف قيمتك لا مسمّاك فقط، ونشاط أسبوعي بسيط: تعليق مدروس أو مشاركة تخصصية. أغلب مسؤولي الاستقطاب يبحثون هناك أولًا.'},
+    {t:'بعد التقديم: تابع بذكاء',d:'انتظر أسبوعًا ثم أرسل رسالة متابعة مختصرة ومهذبة. سجّل طلباتك في جدول: الجهة، التاريخ، الحالة — حتى لا تفوتك فرصة.'}
+  ];
+  app.innerHTML=`<div class="wrap">
+  <div class="page-hero"><span class="eyebrow">من خبرات السوق السعودي</span><h1>نصائح مهنية</h1>
+  <p>خلاصات عملية تساعدك من أول سطر في سيرتك حتى توقيع العرض.</p></div>
+  ${readyHtml}
+  <section><div class="guide-grid">
+  ${tips.map((c,i)=>`<article class="guide rv"><span class="eyebrow" style="width:max-content">نصيحة ${i+1}</span><h3>${c.t}</h3><p class="muted" style="font-size:14.5px">${c.d}</p></article>`).join('')}
+  </div></section>
+  <section><div class="cta rv"><div><h2>جاهز تطبّقها؟</h2><p>ابحث عن فرصتك القادمة الآن.</p></div><a class="btn btn-gold" href="#/">استعرض الوظائف</a></div></section></div>`;
+  const updRd=()=>{
+    const pct=Math.round(done.length/READY.length*100);
+    $('#rdPct').textContent=pct+'%';$('#rdFill').style.width=pct+'%';
+    $('#rdMsg').textContent=pct===100?'جاهز تمامًا — قدّم بثقة 🎯':pct>=70?'قريب جدًا — أكمل الباقي':pct>=40?'بداية جيدة، واصل':'ابدأ بالسيرة الذاتية أولًا';
+  };
+  document.querySelectorAll('[data-rd]').forEach(c=>c.addEventListener('change',()=>{
+    const id=c.dataset.rd;
+    done=c.checked?[...new Set([...done,id])]:done.filter(x=>x!==id);
+    store.set('mk_ready',done);
+    c.closest('label').classList.toggle('done',c.checked);
+    updRd();
+  }));
+  $('#rdReset').addEventListener('click',()=>{done=[];store.set('mk_ready',done);viewTips()});
+  updRd();
+  observe();
+}
+
+/* =========================================================
+   أصحاب العمل — مع معاينة حية
+   ========================================================= */
+function viewEmployers(){
+  setMeta('بوابة أصحاب العمل | مسارك','انشر فرصتك بحسب المدينة والمرحلة المهنية ووصّل إعلانك للباحثين المناسبين.');
+  app.innerHTML=`<div class="wrap">
+  <div class="page-hero"><span class="eyebrow">بوابة أصحاب العمل</span><h1>إعلان أوضح. <em style="color:var(--green);font-style:normal">مرشحون أنسب.</em></h1>
+  <p>انشر فرصتك بحسب المدينة والمرحلة المهنية، وقدّم للباحثين صورة واضحة عن الدور من أول زيارة.</p>
+  <div class="notice info" style="max-width:660px;margin-top:16px"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg><span>نسخة إطلاق تجريبية — لا يتم تحصيل أي مبالغ حاليًا، وتُحفظ المسودات على جهازك فقط.</span></div></div>
+
+  <section id="how-it-works">
+    <div class="sec-head"><h2>كيف تعمل؟</h2></div>
+    <div class="levels" style="grid-template-columns:repeat(3,1fr)">
+      ${[['اختر الباقة','ابدأ مجانًا أو اختر ظهورًا مميزًا بحسب احتياج التوظيف.'],['أرسل تفاصيل الفرصة','أضف المسمى والمتطلبات والمدينة ورابط التقديم الرسمي.'],['المراجعة ثم النشر','تُراجع جودة الإعلان والجهة قبل تفعيل الدفع والنشر.']].map((s,i)=>`
+      <div class="level-card rv" style="align-items:flex-start"><span class="ic" style="font-family:var(--disp);font-weight:800">${i+1}</span><span><b>${s[0]}</b><span>${s[1]}</span></span></div>`).join('')}
+    </div>
+  </section>
+
+  <section id="packages">
+    <div class="sec-head"><div><span class="eyebrow">باقات إطلاق مرنة</span><h2>ابدأ صغيرًا، وتوسّع عند الحاجة</h2></div></div>
+    <div class="packs">
+      <div class="pack rv"><b>تجربة البداية</b><span class="price">مجانًا</span><span class="muted" style="font-size:13.5px">لأول إعلان — مناسبة لتجربة مسارك قبل اعتماد باقة مدفوعة.</span>
+        <ul>${['إعلان واحد لمدة 14 يومًا','مراجعة المحتوى قبل النشر','رابط تقديم خاص بالجهة'].map(x=>`<li>${svgCheck}${x}</li>`).join('')}</ul>
+        <button class="btn btn-o pick-pack" data-pack="free">اختر هذه الباقة</button></div>
+      <div class="pack hot rv"><b>الإعلان المميّز</b><span class="price">299 ر.س <small style="font-size:13px;color:var(--ink-2);font-weight:400">/ 30 يومًا</small></span><span class="muted" style="font-size:13.5px">حضور أوضح لإعلان واحد مع أولوية في نتائج البحث.</span>
+        <ul>${['شارة إعلان مميّز','ظهور في الصفحة الرئيسية','تقرير أداء أساسي','دعم أولوية المراجعة'].map(x=>`<li>${svgCheck}${x}</li>`).join('')}</ul>
+        <button class="btn btn-g pick-pack" data-pack="featured">اختر هذه الباقة</button></div>
+      <div class="pack rv"><b>باقة النمو</b><span class="price">749 ر.س <small style="font-size:13px;color:var(--ink-2);font-weight:400">/ 60 يومًا</small></span><span class="muted" style="font-size:13.5px">للجهات التي لديها أكثر من شاغر وتحتاج حضورًا مستمرًا.</span>
+        <ul>${['3 إعلانات وظيفية','صفحة تعريف بالجهة','أولوية الظهور','تقرير أداء لكل إعلان'].map(x=>`<li>${svgCheck}${x}</li>`).join('')}</ul>
+        <button class="btn btn-o pick-pack" data-pack="growth">اختر هذه الباقة</button></div>
+    </div>
+    <p class="demo-note">الأسعار المقترحة قبل ضريبة القيمة المضافة، وتُراجع قبل الإطلاق التجاري.</p>
+  </section>
+
+  <section id="post-job">
+    <div class="sec-head"><div><span class="eyebrow">إعداد الإعلان</span><h2>أنشئ فرصة تستحق التقديم</h2></div><a class="mini-btn" href="#/dashboard">لوحة الجهة ←</a></div>
+    <div class="emp-split">
+      <form class="form-card" id="jobForm" novalidate>
+        <b style="font-family:var(--disp)">1 — بيانات الجهة</b>
+        <div class="f-row">
+          <div class="field"><label for="pOrg">اسم الجهة</label><input id="pOrg" required><span class="err">اكتب اسم الجهة</span></div>
+          <div class="field"><label for="pEmail">البريد المهني</label><input id="pEmail" type="email" required placeholder="hr@company.sa"><span class="err">اكتب بريدًا مهنيًا صحيحًا</span></div>
+        </div>
+        <b style="font-family:var(--disp)">2 — تفاصيل الوظيفة</b>
+        <div class="f-row">
+          <div class="field"><label for="pTitle">المسمى الوظيفي</label><input id="pTitle" required><span class="err">اكتب المسمى الوظيفي</span></div>
+          <div class="field"><label for="pCity">المدينة</label><select id="pCity" required><option value="">اختر المدينة</option>${cityOptions('')}<option>عن بُعد</option></select><span class="err">اختر المدينة</span></div>
+        </div>
+        <div class="f-row">
+          <div class="field"><label for="pLvl">المرحلة المهنية</label><select id="pLvl">${Object.entries(LEVELS).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></div>
+          <div class="field"><label for="pMode">نمط العمل</label><select id="pMode">${Object.entries(MODES).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></div>
+        </div>
+        <div class="f-row">
+          <div class="field"><label for="pSal">نطاق الراتب (اختياري)</label><input id="pSal" placeholder="مثال: 8,000 – 11,000 ر.س"></div>
+          <div class="field"><label for="pLink">رابط التقديم الرسمي</label><input id="pLink" type="url" required placeholder="https://careers.company.sa/job/123"><span class="err">اكتب رابطًا صحيحًا يبدأ بـ https</span></div>
+        </div>
+        <div class="field"><label for="pDesc">نبذة عن الدور</label><textarea id="pDesc" required></textarea><span class="err">اكتب نبذة مختصرة عن الدور</span></div>
+        <div class="field"><label for="pReq">أهم المتطلبات</label><textarea id="pReq"></textarea></div>
+        <label style="display:flex;gap:9px;align-items:flex-start;font-weight:400;font-size:14px" class="field" id="ackField">
+          <input type="checkbox" id="pAck" style="width:auto;margin-top:5px">
+          <span>أقر بأن بيانات الوظيفة صحيحة، وأن رابط التقديم يتبع الجهة أو مزود توظيف معتمد.<span class="err">يلزم الإقرار قبل الإرسال</span></span>
+        </label>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn btn-g" type="submit">جهّز الطلب للمراجعة</button>
+          <button class="btn btn-o" type="button" id="saveDraft">حفظ كمسودة</button>
+        </div>
+        <p class="muted" style="font-size:12.5px">لن يُرسل الطلب إلى خادم ولن يتم الدفع في هذه النسخة؛ تُحفظ المسودة محليًا على جهازك فقط ويمكنك متابعتها من <a href="#/dashboard" style="color:var(--green);font-weight:600">لوحة الجهة</a>.</p>
+      </form>
+      <div class="preview">
+        <div class="preview-label"><span class="pulse"></span> معاينة مباشرة — هكذا يظهر إعلانك للباحثين</div>
+        <div class="job-card feat" id="pvCard">
+          <div class="job-top">
+            <span class="logo-chip" style="background:var(--night)" id="pvChip">م</span>
+            <div><h3 id="pvTitle">المسمى الوظيفي</h3><div class="co" id="pvOrg">اسم الجهة</div></div>
+          </div>
+          <div class="sal" id="pvSalWrap" style="display:none">${svgSal}<span id="pvSal"></span></div>
+          <div class="tags">
+            <span class="tag gold" id="pvPack">★ الإعلان المميّز</span>
+            <span class="tag" id="pvCity">${svgPin}المدينة</span>
+            <span class="tag" id="pvMode">دوام كامل</span>
+            <span class="tag" id="pvLvl">حديثو التخرج</span>
+          </div>
+          <p class="muted" style="font-size:13.5px" id="pvDesc">سيظهر هنا وصف مختصر وواضح للفرصة الوظيفية عند إدخاله في النموذج.</p>
+          <div class="job-foot"><span class="time">الآن</span><span style="color:var(--green);font-weight:700;font-size:14px">عرض التفاصيل</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>قبل أن يظهر الإعلان للباحثين</h2></div>
+    <div class="guide-grid">
+      <div class="guide rv"><h3>هل يُنشر الإعلان فورًا؟</h3><p class="muted" style="font-size:14.5px">لا. تتم مراجعة هوية الجهة، وضوح المتطلبات، وصلاحية رابط التقديم أولًا.</p></div>
+      <div class="guide rv"><h3>متى يتم الدفع؟</h3><p class="muted" style="font-size:14.5px">بعد قبول الإعلان وقبل النشر. بوابة الدفع غير مفعلة في النسخة الحالية.</p></div>
+      <div class="guide rv"><h3>هل يمكن تعديل الإعلان؟</h3><p class="muted" style="font-size:14.5px">نعم، يمكن تعديل الإعلان أثناء المراجعة، ثم تُتاح إدارة التعديلات من لوحة الجهة.</p></div>
+    </div>
+  </section></div>`;
+
+  let pack='featured';
+  const packNames={free:'تجربة البداية',featured:'★ الإعلان المميّز',growth:'باقة النمو'};
+  document.querySelectorAll('.pick-pack').forEach(b=>b.addEventListener('click',()=>{
+    pack=b.dataset.pack;$('#pvPack').textContent=packNames[pack];
+    toast('اختيرت الباقة: '+packNames[pack].replace('★ ',''));
+    document.getElementById('post-job').scrollIntoView({behavior:'smooth'});
+  }));
+
+  /* معاينة حية */
+  const pv=()=>{ 
+    const t=$('#pTitle').value.trim(), o=$('#pOrg').value.trim(), c=$('#pCity').value, m=$('#pMode').value, l=$('#pLvl').value, d=$('#pDesc').value.trim(), s=$('#pSal').value.trim();
+    $('#pvTitle').textContent=t||'المسمى الوظيفي';
+    $('#pvOrg').textContent=o||'اسم الجهة';
+    $('#pvChip').textContent=(o||'م').trim().slice(0,2);
+    $('#pvCity').innerHTML=svgPin+(c||'المدينة');
+    $('#pvMode').textContent=MODES[m];
+    $('#pvLvl').textContent=LEVELS[l];
+    $('#pvDesc').textContent=d||'سيظهر هنا وصف مختصر وواضح للفرصة الوظيفية عند إدخاله في النموذج.';
+    $('#pvSalWrap').style.display=s?'flex':'none'; $('#pvSal').textContent=s;
+  };
+  ['pTitle','pOrg','pCity','pMode','pLvl','pDesc','pSal'].forEach(id=>document.getElementById(id).addEventListener('input',pv));
+
+  /* وضع تعديل مسودة قادمة من لوحة الجهة */
+  const editId=store.get('mk_edit')||null;
+  if(editId){
+    const d=(store.get('mk_drafts')||[]).find(x=>x.id===editId);
+    if(d){$('#pOrg').value=d.org;$('#pEmail').value=d.email;$('#pTitle').value=d.title;$('#pCity').value=d.city;$('#pLvl').value=d.lvl;$('#pMode').value=d.mode;$('#pSal').value=d.sal||'';$('#pLink').value=d.link;$('#pDesc').value=d.desc;$('#pReq').value=d.req;pack=d.pack||'featured';$('#pvPack').textContent=packNames[pack]||packNames.featured;pv();toast('وضع التعديل: '+d.title)}
+  }
+
+  const fields={pOrg:v=>!!v.trim(),pEmail:v=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v),pTitle:v=>!!v.trim(),pCity:v=>!!v,pLink:v=>/^https:\/\/.+\..+/.test(v),pDesc:v=>!!v.trim()};
+  function validate(){
+    let ok=true;
+    for(const[id,fn]of Object.entries(fields)){
+      const el=document.getElementById(id),bad=!fn(el.value);
+      el.closest('.field').classList.toggle('bad',bad); if(bad)ok=false;
+    }
+    const ack=document.getElementById('pAck');
+    document.getElementById('ackField').classList.toggle('bad',!ack.checked);
+    return ok&&ack.checked;
+  }
+  function collect(status){
+    return{id:(store.get('mk_edit'))||('d'+Date.now()),status,pack,org:$('#pOrg').value.trim(),email:$('#pEmail').value.trim(),title:$('#pTitle').value.trim(),city:$('#pCity').value,lvl:$('#pLvl').value,mode:$('#pMode').value,sal:$('#pSal').value.trim(),link:$('#pLink').value.trim(),desc:$('#pDesc').value.trim(),req:$('#pReq').value.trim(),ts:new Date().toLocaleDateString('ar-SA')};
+  }
+  function upsert(item){let drafts=store.get('mk_drafts')||[];const i=drafts.findIndex(x=>x.id===item.id);if(i>-1)drafts[i]=item;else drafts.unshift(item);store.set('mk_drafts',drafts);store.set('mk_edit',null)}
+  $('#jobForm').addEventListener('submit',e=>{
+    e.preventDefault();
+    if(!validate()){toast('أكمل الحقول المحددة بالأحمر');return}
+    upsert(collect('review'));
+    toast('جُهّز الطلب للمراجعة — تابعه من لوحة الجهة');
+    setTimeout(()=>location.hash='#/dashboard',900);
+  });
+  $('#saveDraft').addEventListener('click',()=>{
+    upsert(collect('draft'));
+    toast('حُفظت المسودة على هذا الجهاز');
+  });
+  observe();
+}
+
+function viewApplications(){
+  setMeta('تقديماتي | مسارك','تابع حالة الوظائف التي قدّمت عليها من مكان واحد.');
+  const list=apps.map(a=>({...a,job:JOBS.find(j=>j.id===a.id)})).filter(x=>x.job);
+  const stCl={applied:'background:var(--green-t);color:var(--green-d)',interview:'background:var(--gold-t);color:var(--gold-ink)',offer:'background:#e3f2ff;color:#1c5d8f',rejected:'background:#f7e4e4;color:#c03636'};
+  app.innerHTML=`<div class="wrap">
+  <div class="page-hero"><span class="eyebrow">سجلّك الشخصي</span><h1>تقديماتي</h1>
+  <p>سجّل الوظائف التي قدّمت عليها وحدّث حالتها أولًا بأول — حتى لا تفوتك متابعة.</p></div>
+  <div class="dash-stats">
+    <div class="stat"><b>${list.length}</b><span>إجمالي التقديمات</span></div>
+    <div class="stat"><b>${list.filter(x=>x.status==='interview').length}</b><span>مقابلات</span></div>
+    <div class="stat"><b>${list.filter(x=>x.status==='offer').length}</b><span>عروض</span></div>
+    <div class="stat"><b>${list.filter(x=>x.status==='applied').length}</b><span>بانتظار الرد</span></div>
+  </div>
+  <section>${list.length?`<div style="display:grid;gap:12px">${list.map(x=>`
+    <div class="app-row">
+      <div><b><a href="#/job/${x.job.id}" style="color:var(--green)">${esc(x.job.t)}</a></b>
+      <div class="muted" style="font-size:13px">${esc(x.job.co)} • ${esc(x.job.city)} • قدّمت بتاريخ ${esc(x.ts)}</div></div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+        <span class="st-pill" style="${stCl[x.status]}">${APP_STATUS[x.status]}</span>
+        <select class="status-sel" onchange="setAppStatus('${x.id}',this.value)" aria-label="حالة التقديم">
+          ${Object.entries(APP_STATUS).map(([k,v])=>`<option value="${k}" ${x.status===k?'selected':''}>${v}</option>`).join('')}
+        </select>
+        <button class="mini-btn danger" onclick="removeApp('${x.id}')">إزالة</button>
+      </div>
+    </div>`).join('')}</div>`:
+  `<div class="empty"><b>ما سجّلت أي تقديم بعد</b>افتح أي وظيفة واضغط «سجّل أني قدّمت» لتتابع حالتها هنا. <a href="#/" style="color:var(--green);font-weight:700">استعرض الوظائف</a>.</div>`}</section>
+  <div class="notice info" style="margin-top:6px"><span>هذا السجل محفوظ على جهازك فقط، وهو أداة تنظيم شخصية — لا يُرسل للجهات.</span></div></div>`;
+}
+
+function viewCompare(){
+  setMeta('مقارنة الوظائف | مسارك','قارن حتى 3 وظائف جنبًا إلى جنب لتتخذ قرارًا أوضح.');
+  const list=cmp.map(id=>JOBS.find(j=>j.id===id)).filter(Boolean);
+  if(!list.length){app.innerHTML=`<div class="wrap"><div class="empty" style="margin:60px 0"><b>ما اخترت وظائف للمقارنة</b>اضغط رمز المقارنة ⇄ على أي بطاقة (بجانب القلب) لإضافتها هنا. <a href="#/" style="color:var(--green);font-weight:700">استعرض الوظائف</a>.</div></div>`;return}
+  const row=(label,fn)=>`<tr><td>${label}</td>${list.map(j=>`<td>${fn(j)}</td>`).join('')}</tr>`;
+  app.innerHTML=`<div class="wrap">
+  <div class="page-hero"><span class="eyebrow">قرار أوضح</span><h1>مقارنة الوظائف</h1><p>جنبًا إلى جنب — أزل أو أضف من رمز المقارنة على البطاقات.</p></div>
+  <section><div class="cmp-table-wrap"><table class="cmp">
+  <tr><th>&nbsp;</th>${list.map(j=>`<th><a href="#/job/${j.id}" style="color:var(--green)">${esc(j.t)}</a><div class="muted" style="font-weight:400;font-size:12.5px">${esc(j.co)}</div></th>`).join('')}</tr>
+  ${row('الراتب',j=>`<b style="color:var(--green)">${esc(j.sal)}</b>`)}
+  ${row('المدينة',j=>esc(j.city))}
+  ${row('المرحلة',j=>LEVELS[j.lvl])}
+  ${row('نمط العمل',j=>MODES[j.mode])}
+  ${row('المؤهل',j=>esc(j.deg))}
+  ${row('آخر موعد',j=>esc(j.dl))}
+  ${row('أبرز المتطلبات',j=>`<ul style="padding-inline-start:16px;display:grid;gap:4px;font-size:13px">${j.req.slice(0,3).map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`)}
+  ${row('',j=>`<a class="btn btn-g" style="padding:9px 16px;font-size:13.5px" href="${j.apply}">قدّم الآن</a>`)}
+  </table></div></section></div>`;
+}
+
+function viewDashboard(){
+  setMeta('لوحة الجهة | مسارك','تابع مسودات الإعلانات وحالة المراجعة من مكان واحد.');
+  const drafts=store.get('mk_drafts')||[];
+  const nDraft=drafts.filter(d=>d.status==='draft').length, nReview=drafts.filter(d=>d.status==='review').length;
+  app.innerHTML=`<div class="wrap">
+  <div class="page-hero"><span class="eyebrow">لوحة الجهة</span><h1>مرحبًا بك في مسارك</h1>
+  <p>تابع مسودات الإعلانات وحالة المراجعة من مكان واحد.</p>
+  <a class="btn btn-g" style="margin-top:14px" href="#/employers#post-job">+ إعلان جديد</a></div>
+  <div class="dash-stats">
+    <div class="stat"><b>${nDraft}</b><span>مسودات محلية</span></div>
+    <div class="stat"><b>${nReview}</b><span>جاهز للمراجعة</span></div>
+    <div class="stat"><b>0</b><span>إعلانات منشورة</span></div>
+    <div class="stat"><b>0 ر.س</b><span>إيراد مسجل</span></div>
+  </div>
+  <section>
+    <div class="sec-head"><h2>آخر نشاط</h2><span class="tag">محفوظ على هذا الجهاز</span></div>
+    ${drafts.length?`<div style="display:grid;gap:12px">${drafts.map(d=>`
+      <div class="draft-row">
+        <div><b>${esc(d.title)}</b><div class="muted" style="font-size:13px">${esc(d.org)} • ${esc(d.city)} • ${LEVELS[d.lvl]||''}${d.sal?' • '+esc(d.sal):''} • ${esc(d.ts)}</div></div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <span class="st">${d.status==='review'?'بانتظار المراجعة':'مسودة'}</span>
+          <button class="mini-btn" onclick="editDraft('${d.id}')">تعديل</button>
+          <button class="mini-btn danger" onclick="delDraft('${d.id}')">حذف</button>
+        </div>
+      </div>`).join('')}</div>`:
+    `<div class="empty"><b>لا توجد مسودات بعد</b>أنشئ إعلانك الأول من <a href="#/employers#post-job" style="color:var(--green);font-weight:700">بوابة أصحاب العمل</a>.</div>`}
+  </section>
+  <div class="notice warn"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5m0 3h.01"/></svg><span><b>هذه لوحة تشغيل أولية.</b> تعرض المسودات المحفوظة على جهازك فقط. الحسابات، الدفع، والإحصاءات الفعلية تُفعّل بعد ربط قاعدة البيانات وبوابة الدفع.</span></div></div>`;
+}
+window.delDraft=id=>{let d=store.get('mk_drafts')||[];d=d.filter(x=>x.id!==id);store.set('mk_drafts',d);toast('حُذفت المسودة');viewDashboard()};
+window.editDraft=id=>{store.set('mk_edit',id);location.hash='#/employers#post-job';if(location.hash==='#/employers#post-job')render()};
+
+function viewAbout(){
+  setMeta('عن مسارك | منصة توظيف سعودية','قصة مسارك: منصة تساعد الباحثين في كل مرحلة مهنية على إيجاد الفرصة الأنسب.');
+  app.innerHTML=`<div class="wrap"><div class="prose">
+  <h1>عن مسارك</h1>
+  <p>«مسارك» منصة سعودية تنطلق من فكرة بسيطة: الفرصة المناسبة تختلف باختلاف مرحلتك المهنية. ما يناسب خريجًا جديدًا لا يناسب صاحب خبرة عشر سنوات، وما يبحث عنه حامل الماجستير يختلف عمّا يبحث عنه القيادي.</p>
+  <h2>ماذا نقدّم؟</h2>
+  <ul><li>تصنيف الفرص حسب أربع مراحل مهنية: حديثو التخرج، أصحاب الخبرة، الماجستير، والوظائف القيادية.</li>
+  <li>تغطية جغرافية لكل مناطق المملكة الثلاث عشرة ومدنها ومحافظاتها.</li>
+  <li>عرض نطاق الراتب وآخر موعد للتقديم بشفافية متى ما وفّرتها الجهة.</li>
+  <li>مراجعة الإعلانات قبل نشرها للتأكد من وضوح المتطلبات وصلاحية روابط التقديم.</li></ul>
+  <h2>أين نحن الآن؟</h2>
+  <p>هذه نسخة معاينة أولية. الوظائف المعروضة بيانات توضيحية لتجربة المنصة، وسيتم ربط مصادر التوظيف الرسمية وتفعيل الحسابات والتنبيهات في الإصدارات القادمة.</p>
+  <h2>تواصل معنا</h2>
+  <p>للاستفسارات والشراكات: <a href="mailto:hello@masarak-jobs.sa" style="color:var(--green);font-weight:600">hello@masarak-jobs.sa</a></p>
+  </div></div>`;
+}
+
+function viewPrivacy(){
+  setMeta('سياسة الخصوصية | مسارك','كيف تتعامل منصة مسارك مع بياناتك في نسخة المعاينة الحالية.');
+  app.innerHTML=`<div class="wrap"><div class="prose">
+  <h1>سياسة الخصوصية</h1>
+  <p class="muted">آخر تحديث: يوليو 2026 — تنطبق هذه السياسة على نسخة المعاينة الحالية.</p>
+  <h2>ما البيانات التي نجمعها؟</h2>
+  <ul><li><b>المحفوظات والمسودات:</b> تُخزّن محليًا على جهازك (متصفحك) فقط، ولا تُرسل إلى أي خادم.</li>
+  <li><b>البريد الإلكتروني للتنبيهات:</b> يُحفظ محليًا في هذه النسخة ولا يُرسل لأي طرف. عند تفعيل خدمة التنبيهات سنطلب موافقتك مجددًا.</li>
+  <li><b>بيانات نموذج الجهات:</b> تُحفظ كمسودة على جهازك ولا تُعالج خارجيًا.</li></ul>
+  <h2>ما لا نفعله</h2>
+  <ul><li>لا نبيع بياناتك أو نشاركها مع أطراف ثالثة.</li>
+  <li>لا نستخدم ملفات تتبع إعلانية في هذه النسخة.</li></ul>
+  <h2>حذف بياناتك</h2>
+  <p>لأن كل البيانات محلية، يمكنك حذفها بمسح بيانات الموقع من إعدادات متصفحك، أو حذف المسودات من لوحة الجهة مباشرة.</p>
+  <h2>عند الإطلاق الرسمي</h2>
+  <p>ستُحدّث هذه السياسة بما يتوافق مع نظام حماية البيانات الشخصية في المملكة العربية السعودية قبل تفعيل الحسابات وجمع أي بيانات على الخوادم.</p>
+  </div></div>`;
+}
+
+function viewTerms(){
+  setMeta('الشروط والأحكام | مسارك','شروط استخدام منصة مسارك في نسختها التجريبية.');
+  app.innerHTML=`<div class="wrap"><div class="prose">
+  <h1>الشروط والأحكام</h1>
+  <p class="muted">آخر تحديث: يوليو 2026</p>
+  <h2>1. طبيعة النسخة الحالية</h2>
+  <p>«مسارك» في هذه المرحلة نسخة معاينة تجريبية. الوظائف المعروضة بيانات توضيحية، ولا تمثل فرص توظيف فعلية حتى ربط مصادر التوظيف الرسمية.</p>
+  <h2>2. استخدام المنصة</h2>
+  <ul><li>يلتزم المستخدم بتقديم معلومات صحيحة عند استخدام النماذج.</li>
+  <li>يُمنع استخدام المنصة لنشر محتوى مضلل أو انتحال صفة جهات توظيف.</li></ul>
+  <h2>3. إعلانات الجهات</h2>
+  <ul><li>تخضع جميع الإعلانات للمراجعة قبل النشر، ويحق للمنصة رفض أي إعلان لا يستوفي معايير الجودة.</li>
+  <li>الأسعار المعروضة مقترحة وقابلة للمراجعة قبل الإطلاق التجاري، ولا يتم تحصيل مبالغ في النسخة الحالية.</li></ul>
+  <h2>4. حدود المسؤولية</h2>
+  <p>المنصة وسيط عرض، والتقديم يتم عبر روابط الجهات الرسمية. لا تتحمل «مسارك» مسؤولية قرارات التوظيف أو صحة بيانات الجهات المعلنة، مع التزامها بمراجعة الإعلانات قدر الإمكان.</p>
+  <h2>5. التعديلات</h2>
+  <p>يحق للمنصة تعديل هذه الشروط، وسيُشار لتاريخ آخر تحديث أعلى الصفحة.</p>
+  </div></div>`;
+}
+
+/* =========================================================
+   الراوتر
+   ========================================================= */
+function render(){
+  const raw=location.hash.replace(/^#\/?/,'')||'';
+  const [pathAndQuery,anchor]=raw.split('#');
+  const [path,qs]=pathAndQuery.split('?');
+  const params=new URLSearchParams(qs||'');
+  const seg=path.split('/').filter(Boolean);
+
+  document.querySelectorAll('[data-nav]').forEach(a=>a.classList.remove('on'));
+  const mark=k=>{const a=document.querySelector(`[data-nav="${k}"]`);if(a)a.classList.add('on')};
+
+  if(seg[0]!=='job')document.getElementById('jobld')?.remove();
+
+  if(seg[0]==='job'&&seg[1]){viewJob(seg[1]);mark('home')}
+  else if(seg[0]==='saved')viewSaved();
+  else if(seg[0]==='applications'){viewApplications();mark('apps')}
+  else if(seg[0]==='compare')viewCompare();
+  else if(seg[0]==='graduate-programs'){viewGrad();mark('grad')}
+  else if(seg[0]==='masters-jobs'){viewMasters();mark('masters')}
+  else if(seg[0]==='career-tips'){viewTips();mark('tips')}
+  else if(seg[0]==='employers'){viewEmployers();mark('emp')}
+  else if(seg[0]==='dashboard'){viewDashboard();mark('emp')}
+  else if(seg[0]==='about')viewAbout();
+  else if(seg[0]==='privacy')viewPrivacy();
+  else if(seg[0]==='terms')viewTerms();
+  else {viewHome(params);mark('home')}
+
+  if(anchor){setTimeout(()=>document.getElementById(anchor)?.scrollIntoView({behavior:'smooth'}),60)}
+  else window.scrollTo({top:0});
+  document.getElementById('navLinks').classList.remove('open');
+  initAds();
+}
+window.addEventListener('hashchange',render);
+document.getElementById('menuBtn').addEventListener('click',e=>{
+  const n=document.getElementById('navLinks');n.classList.toggle('open');
+  e.currentTarget.setAttribute('aria-expanded',n.classList.contains('open'));
+});
+/* الوضع الليلي */
+const SUN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+const MOON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>';
+function applyTheme(t){document.documentElement.setAttribute('data-theme',t);document.getElementById('themeBtn').innerHTML=(t==='dark'?SUN:MOON);store.set('mk_theme',t)}
+document.getElementById('themeBtn').addEventListener('click',()=>applyTheme(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark'));
+applyTheme(store.get('mk_theme')||'light');
+
+/* زر العودة للأعلى + شريط المقارنة */
+const toTop=document.getElementById('toTop');
+toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+window.addEventListener('scroll',()=>toTop.classList.toggle('show',scrollY>500),{passive:true});
+renderCmpBar();
+
+/* اختصار / للبحث السريع */
+document.addEventListener('keydown',e=>{
+  if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){
+    const f=document.getElementById('fQ');
+    if(f){e.preventDefault();f.focus()}else{location.hash='#/';setTimeout(()=>document.getElementById('fQ')?.focus(),80)}
+  }
+});
+
+if(ADSENSE_CLIENT){const sc=document.createElement('script');sc.async=true;sc.src='https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+ADSENSE_CLIENT;sc.crossOrigin='anonymous';document.head.appendChild(sc)}
+updateSavedCount();render();loadSheet();loadAds();
+</script>
+</body>
+</html>
